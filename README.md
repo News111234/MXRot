@@ -1,4 +1,4 @@
-# MXRot: Co-Designing Rotation-Aware Adaptive Microscaling FP4 Quantization and Acceleration for Edge LLM Inference
+# MXRot
 
 MXRot combines blockwise Hadamard rotation, adaptive microscaling FP4, and offline weight quantization. This repository contains a first-order GEMM simulator and portable PyTorch scripts for MXRot and the M²XFP baseline.
 
