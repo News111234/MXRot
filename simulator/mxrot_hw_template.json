@@ -1,0 +1,64 @@
+{
+  "_warning": "ALL NUMBERS BELOW ARE PLACEHOLDERS, NOT MXRot RTL RESULTS. Replace them before scientific use.",
+  "shared": {
+    "tile_m": 4,
+    "tile_n": 8,
+    "tile_k": 32,
+    "mac_per_tg_cycle": 16,
+    "mac_task_setup_cycles": 1,
+    "dram_bandwidth_gbps": 32,
+    "activation_input_bytes_per_elem": 2,
+    "output_bytes_per_elem": 2
+  },
+  "designs": {
+    "MXFP": {
+      "frequency_mhz": 500,
+      "parallel_tgs": 1,
+      "mac_pipeline_latency_cycles": 4,
+      "rotation_enabled": false,
+      "converter_engines": 1,
+      "converter_subblock_S": 32,
+      "converter_ii_cycles": 1,
+      "converter_latency_cycles": 5,
+      "converter_group_setup_cycles": 2,
+      "weight_bits": 4,
+      "shared_exp_bytes_per_group": 1,
+      "config_bits_per_subblock": 0,
+      "hier1_bits_per_subblock": 0
+    },
+    "MXFFP": {
+      "frequency_mhz": 500,
+      "parallel_tgs": 1,
+      "mac_pipeline_latency_cycles": 4,
+      "rotation_enabled": false,
+      "converter_engines": 1,
+      "converter_subblock_S": 32,
+      "converter_ii_cycles": 1,
+      "converter_latency_cycles": 5,
+      "converter_group_setup_cycles": 3,
+      "weight_bits": 4,
+      "shared_exp_bytes_per_group": 1,
+      "config_bits_per_subblock": 1,
+      "hier1_bits_per_subblock": 0
+    },
+    "MXRot": {
+      "frequency_mhz": 500,
+      "parallel_tgs": 1,
+      "mac_pipeline_latency_cycles": 4,
+      "rotation_enabled": true,
+      "rotation_R": 32,
+      "rotation_engines": 1,
+      "rotation_ii_cycles": 1,
+      "rotation_latency_cycles": 5,
+      "converter_engines": 1,
+      "converter_subblock_S": 32,
+      "converter_ii_cycles": 1,
+      "converter_latency_cycles": 5,
+      "converter_group_setup_cycles": 4,
+      "weight_bits": 4,
+      "shared_exp_bytes_per_group": 1,
+      "config_bits_per_subblock": 1,
+      "hier1_bits_per_subblock": 1
+    }
+  }
+}
