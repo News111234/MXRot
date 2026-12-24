@@ -46,11 +46,10 @@ The GEMM estimator requires no third-party Python packages, and the synthetic qu
 
 ### Full-model evaluation environment
 
-MXRot full-model evaluation and cross-device checks have been performed on the following GPUs:
+MXRot full-model evaluation was performed on the following GPU:
 
 ```text
 NVIDIA GeForce RTX 5090 (32 GB)
-NVIDIA GeForce RTX 4090 (48 GB configuration)
 ```
 
 The separate LLM evaluation workflow uses PyTorch, Hugging Face Transformers, Datasets and the LM Evaluation Harness. One recorded zero-shot evaluation configuration used:
