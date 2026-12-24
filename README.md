@@ -8,7 +8,7 @@ The main components are:
 
 - **Blockwise Hadamard rotation (H32):** normalized 32-element rotation is applied along the input-feature dimension to both weights and activations. Weights are rotated offline, while activations are rotated at the input of linear operators.
 - **Rotation-driven dual-format adaptation:** fixed 32-element subblocks select between E1M2 and E2M1. Multiple subblocks can share one exponent, with supported group sizes `G = 32, 64, 128, 256, 512, 1024`. The activation reference uses relative-exponent counts for format selection.
-- **AMORQ:** the offline weight reference combines shared-exponent and micro-format selection with second-order quantization error compensation in the rotated basis.
+- **AMORQ (Adaptive Micro-format Orthogonal-Rotation Quantization):** the offline weight reference combines shared-exponent and micro-format selection with second-order quantization error compensation in the rotated basis.
 
 This repository provides portable PyTorch reference quantizers and a first-order GEMM performance estimator. The two components can be used independently.
 
@@ -33,6 +33,36 @@ MXRot/
 | [`quantization/`](quantization) | Rotation, FP4 pseudo-quantization, offline weight optimization and numerical error evaluation |
 | [`simulator/`](simulator) | Component cycle and memory-traffic estimation for GEMM workloads |
 
+## Environment
+
+The released reference examples were tested with the following environment:
+
+```text
+Python        3.12.7
+PyTorch       2.13.0 (CPU build)
+```
+
+The GEMM estimator requires no third-party Python packages, and the synthetic quantization demos do not require a GPU. The reference quantizers can also be used with CUDA-enabled PyTorch installations.
+
+### Full-model evaluation environment
+
+MXRot full-model evaluation and cross-device checks have been performed on the following GPUs:
+
+```text
+NVIDIA GeForce RTX 5090 (32 GB)
+NVIDIA GeForce RTX 4090 (48 GB configuration)
+```
+
+The separate LLM evaluation workflow uses PyTorch, Hugging Face Transformers, Datasets and the LM Evaluation Harness. One recorded zero-shot evaluation configuration used:
+
+```text
+Transformers  4.47.0
+Datasets      3.6.0
+lm-eval       0.4.4
+```
+
+These are full-model evaluation dependencies, not requirements for the standalone reference demos. Select a CUDA-enabled PyTorch build compatible with the installed GPU and driver when running model-scale experiments.
+
 ## Installation
 
 Clone the repository and enter its root directory:
@@ -47,6 +77,12 @@ Python 3.10 or newer is recommended. The GEMM estimator uses only the Python sta
 ```bash
 python -m pip install torch
 ```
+
+## Model and Dataset Preparation
+
+The standalone demos generate their own inputs, so no pretrained model or dataset download is needed for the quick start.
+
+For integration into a full-model evaluation harness, prepare the desired LLM checkpoint and tokenizer, a calibration dataset, and an evaluation dataset (e.g., WikiText-2 for perplexity). Apply weight and input-activation quantization at the linear operators, keeping the dataset split, context length, scoring procedure, forward precision and random seed consistent when comparing methods.
 
 ## Quantization and Numerical Evaluation
 
@@ -85,8 +121,29 @@ The CSV includes cycle estimates for matrix multiplication, rotation, format con
 
 **Note:** the hardware JSON contains illustrative parameters, not measured RTL results. This is a first-order analytical estimator, not a calibrated cycle-accurate simulator. Replace the template parameters with measured latency, throughput and timing data before using the estimates for scientific comparisons.
 
+## Reproduction Guide
+
+| Experiment or component | Entry point |
+| --- | --- |
+| H32 rotation and FP4 format selection | [`quantization/mxffp.py`](quantization/mxffp.py) |
+| AMORQ offline weight quantization | [`quantization/amorq.py`](quantization/amorq.py) |
+| M²XFP numerical baseline | [`quantization/m2xfp/`](quantization/m2xfp) |
+| Tensor and linear-output MSE | [`quantization/demo.py`](quantization/demo.py) |
+| GEMM cycle and traffic estimates | [`simulator/gemm_sim_v1.py`](simulator/gemm_sim_v1.py) |
+| Hardware configuration | [`simulator/mxrot_hw_template.json`](simulator/mxrot_hw_template.json) |
+
+The provided demos are self-contained reference experiments. Full-model accuracy and calibrated system-level evaluation require the corresponding external evaluation harness, model data and measured hardware parameters.
+
+## Citation
+
+If you use MXRot or its reference implementations in your research, please cite the MXRot project. The complete paper citation will be provided when bibliographic information is available.
+
 ## License and Upstream Reference
 
 MXRot code is under the [MIT License](LICENSE). The vendored [M²XFP baseline](quantization/m2xfp/quant_func.py) comes from the [SJTU ReArch Lab implementation](https://github.com/SJTU-ReArch-Group/M2XFP_ASPLOS26/blob/main/mxq/quantize/quant_func.py), upstream file blob `699142eeedc3a6ada30ae8554dc6b3181ee49fb1`. The bundled copy initializes the lookup tables on CPU so that the existing device transfers work on either CPU or CUDA. See the [upstream license](quantization/m2xfp/LICENSE) for its copyright and terms.
 
 Model weights and datasets are not distributed in this repository and remain subject to their respective licenses.
+
+## Acknowledgements
+
+We thank the developers of PyTorch, Hugging Face Transformers, Datasets and the LM Evaluation Harness, as well as the authors of M²XFP and related open-source quantization implementations.
