@@ -1,0 +1,1032 @@
+{
+  "mode": "cap224mid1024",
+  "plans": {
+    "LLaMA-2-7B": {
+      "PREFILL": [
+        [
+          1,
+          32000,
+          4096,
+          1
+        ],
+        [
+          4096,
+          4096,
+          4096,
+          128
+        ],
+        [
+          4096,
+          4096,
+          11008,
+          32
+        ],
+        [
+          4096,
+          11008,
+          4096,
+          64
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          4096,
+          4096,
+          128
+        ],
+        [
+          1,
+          4096,
+          11008,
+          32
+        ],
+        [
+          1,
+          11008,
+          4096,
+          64
+        ],
+        [
+          1,
+          32000,
+          4096,
+          1
+        ]
+      ]
+    },
+    "Llama-3-8B": {
+      "PREFILL": [
+        [
+          1,
+          128256,
+          4096,
+          1
+        ],
+        [
+          4096,
+          1024,
+          4096,
+          64
+        ],
+        [
+          4096,
+          4096,
+          4096,
+          64
+        ],
+        [
+          4096,
+          4096,
+          14336,
+          32
+        ],
+        [
+          4096,
+          14336,
+          4096,
+          64
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          1024,
+          4096,
+          64
+        ],
+        [
+          1,
+          4096,
+          4096,
+          64
+        ],
+        [
+          1,
+          4096,
+          14336,
+          32
+        ],
+        [
+          1,
+          14336,
+          4096,
+          64
+        ],
+        [
+          1,
+          128256,
+          4096,
+          1
+        ]
+      ]
+    },
+    "Falcon-7B": {
+      "PREFILL": [
+        [
+          4096,
+          4544,
+          4608,
+          32
+        ],
+        [
+          4096,
+          4544,
+          18176,
+          32
+        ],
+        [
+          4096,
+          4672,
+          4608,
+          32
+        ],
+        [
+          4096,
+          18176,
+          4608,
+          32
+        ],
+        [
+          1,
+          65024,
+          4608,
+          1
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          4544,
+          4608,
+          32
+        ],
+        [
+          1,
+          4544,
+          18176,
+          32
+        ],
+        [
+          1,
+          4672,
+          4608,
+          32
+        ],
+        [
+          1,
+          18176,
+          4608,
+          32
+        ],
+        [
+          1,
+          65024,
+          4608,
+          1
+        ]
+      ]
+    },
+    "Mistral-7B-v0.3": {
+      "PREFILL": [
+        [
+          1,
+          32768,
+          4096,
+          1
+        ],
+        [
+          4096,
+          1024,
+          4096,
+          64
+        ],
+        [
+          4096,
+          4096,
+          4096,
+          64
+        ],
+        [
+          4096,
+          4096,
+          14336,
+          32
+        ],
+        [
+          4096,
+          14336,
+          4096,
+          64
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          1024,
+          4096,
+          64
+        ],
+        [
+          1,
+          4096,
+          4096,
+          64
+        ],
+        [
+          1,
+          4096,
+          14336,
+          32
+        ],
+        [
+          1,
+          14336,
+          4096,
+          64
+        ],
+        [
+          1,
+          32768,
+          4096,
+          1
+        ]
+      ]
+    },
+    "OPT-6.7B": {
+      "PREFILL": [
+        [
+          4096,
+          4096,
+          4096,
+          128
+        ],
+        [
+          4096,
+          4096,
+          16384,
+          32
+        ],
+        [
+          4096,
+          16384,
+          4096,
+          32
+        ],
+        [
+          1,
+          50272,
+          4096,
+          1
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          4096,
+          4096,
+          128
+        ],
+        [
+          1,
+          4096,
+          16384,
+          32
+        ],
+        [
+          1,
+          16384,
+          4096,
+          32
+        ],
+        [
+          1,
+          50272,
+          4096,
+          1
+        ]
+      ]
+    },
+    "LLaMA-2-13B": {
+      "PREFILL": [
+        [
+          1,
+          32000,
+          5120,
+          1
+        ],
+        [
+          4096,
+          5120,
+          5120,
+          160
+        ],
+        [
+          4096,
+          5120,
+          13824,
+          40
+        ],
+        [
+          4096,
+          13824,
+          5120,
+          80
+        ]
+      ],
+      "DECODE": [
+        [
+          1,
+          5120,
+          5120,
+          160
+        ],
+        [
+          1,
+          5120,
+          13824,
+          40
+        ],
+        [
+          1,
+          13824,
+          5120,
+          80
+        ],
+        [
+          1,
+          32000,
+          5120,
+          1
+        ]
+      ]
+    }
+  },
+  "original": {
+    "1x13824x5120": {
+      "total_cycles": 27075482,
+      "read_requests": 622240,
+      "write_requests": 432
+    },
+    "1x32000x4096": {
+      "total_cycles": 50323049,
+      "read_requests": 1152128,
+      "write_requests": 1000
+    },
+    "1x4096x4096": {
+      "total_cycles": 6423456,
+      "read_requests": 147584,
+      "write_requests": 128
+    },
+    "1x4096x11008": {
+      "total_cycles": 17244438,
+      "read_requests": 396632,
+      "write_requests": 128
+    },
+    "1x11008x4096": {
+      "total_cycles": 17319658,
+      "read_requests": 396416,
+      "write_requests": 344
+    },
+    "1x128256x4096": {
+      "total_cycles": 201655506,
+      "read_requests": 4617344,
+      "write_requests": 4008
+    },
+    "1x1024x4096": {
+      "total_cycles": 1614756,
+      "read_requests": 36992,
+      "write_requests": 32
+    },
+    "1x4096x14336": {
+      "total_cycles": 22459486,
+      "read_requests": 516544,
+      "write_requests": 128
+    },
+    "1x14336x4096": {
+      "total_cycles": 22452456,
+      "read_requests": 516224,
+      "write_requests": 448
+    },
+    "1x65024x4608": {
+      "total_cycles": 114918749,
+      "read_requests": 2633616,
+      "write_requests": 2032
+    },
+    "1x18176x4608": {
+      "total_cycles": 32204008,
+      "read_requests": 736272,
+      "write_requests": 568
+    },
+    "4096x4544x4608": {
+      "total_cycles": 1524079431,
+      "read_requests": 31711136,
+      "write_requests": 581632
+    },
+    "4096x4544x18176": {
+      "total_cycles": 11880574281,
+      "read_requests": 287301632,
+      "write_requests": 581632
+    },
+    "4096x4672x4608": {
+      "total_cycles": 1569554843,
+      "read_requests": 32597600,
+      "write_requests": 598016
+    },
+    "1x5120x13824": {
+      "total_cycles": 27064639,
+      "read_requests": 622512,
+      "write_requests": 160
+    },
+    "1x5120x5120": {
+      "total_cycles": 10035691,
+      "read_requests": 230560,
+      "write_requests": 160
+    },
+    "1x4544x18176": {
+      "total_cycles": 31662306,
+      "read_requests": 726472,
+      "write_requests": 142
+    },
+    "1x4544x4608": {
+      "total_cycles": 8062290,
+      "read_requests": 184176,
+      "write_requests": 142
+    },
+    "1x4672x4608": {
+      "total_cycles": 8288490,
+      "read_requests": 189360,
+      "write_requests": 146
+    },
+    "4096x5120x13824": {
+      "total_cycles": 10872017394,
+      "read_requests": 292796416,
+      "write_requests": 655360
+    },
+    "4096x13824x5120": {
+      "total_cycles": 6797297398,
+      "read_requests": 173586432,
+      "write_requests": 1769472
+    },
+    "4096x4096x4096": {
+      "total_cycles": 1258049698,
+      "read_requests": 30062592,
+      "write_requests": 524288
+    },
+    "4096x11008x4096": {
+      "total_cycles": 3411660595,
+      "read_requests": 80492544,
+      "write_requests": 1409024
+    },
+    "4096x4096x11008": {
+      "total_cycles": 6832960588,
+      "read_requests": 175159296,
+      "write_requests": 524288
+    },
+    "4096x1024x4096": {
+      "total_cycles": 318804884,
+      "read_requests": 7649280,
+      "write_requests": 131072
+    },
+    "4096x4096x14336": {
+      "total_cycles": 8737063908,
+      "read_requests": 237737984,
+      "write_requests": 524288
+    },
+    "4096x14336x4096": {
+      "total_cycles": 4091865681,
+      "read_requests": 91798982,
+      "write_requests": 1835008
+    },
+    "4096x18176x4608": {
+      "total_cycles": 6121757125,
+      "read_requests": 126119552,
+      "write_requests": 2326528
+    },
+    "4096x4096x16384": {
+      "total_cycles": 8907041242,
+      "read_requests": 233912320,
+      "write_requests": 524288
+    },
+    "4096x16384x4096": {
+      "total_cycles": 4666865673,
+      "read_requests": 104885318,
+      "write_requests": 2097152
+    },
+    "4096x5120x5120": {
+      "total_cycles": 2515408342,
+      "read_requests": 64403456,
+      "write_requests": 655360
+    },
+    "1x50272x4096": {
+      "total_cycles": 79050462,
+      "read_requests": 1809920,
+      "write_requests": 1571
+    },
+    "1x32768x4096": {
+      "total_cycles": 51346039,
+      "read_requests": 1179776,
+      "write_requests": 1024
+    },
+    "1x4096x16384": {
+      "total_cycles": 25655536,
+      "read_requests": 590336,
+      "write_requests": 128
+    },
+    "1x16384x4096": {
+      "total_cycles": 25658256,
+      "read_requests": 589952,
+      "write_requests": 512
+    },
+    "1x32000x5120": {
+      "total_cycles": 62904090,
+      "read_requests": 1440160,
+      "write_requests": 1000
+    }
+  },
+  "changed": {
+    "4096x1024x4096": {
+      "before": {
+        "total_cycles": 318804884,
+        "matrix_cycles": 318803561,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 192271996,
+        "frontend_groups": 3190784,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 524288,
+        "read_requests": 7649280,
+        "write_requests": 131072,
+        "logical_read_bytes": 489553920,
+        "controller_cycles": {
+          "controller_0": 1323,
+          "controller_1": 524288,
+          "controller_2": 524288,
+          "controller_3": 317754985
+        },
+        "aggregate_segment_metrics": [
+          317230697,
+          283158889,
+          14435584,
+          17825792,
+          761856,
+          499712
+        ],
+        "ddr_acts": 2836291,
+        "ddr_active_cycles": 759272326,
+        "ddr_refreshes": 163489,
+        "ddr_active_pd_cycles": 68739032
+      },
+      "after": {
+        "total_cycles": 291473732,
+        "matrix_cycles": 291472501,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 171980553,
+        "frontend_groups": 2301952,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 524288,
+        "read_requests": 6760448,
+        "write_requests": 131072,
+        "logical_read_bytes": 432668672,
+        "controller_cycles": {
+          "controller_0": 1231,
+          "controller_1": 524288,
+          "controller_2": 524288,
+          "controller_3": 290423925
+        },
+        "aggregate_segment_metrics": [
+          289899637,
+          254883445,
+          15379968,
+          17825792,
+          761856,
+          499712
+        ],
+        "ddr_acts": 2649768,
+        "ddr_active_cycles": 694328653,
+        "ddr_refreshes": 149473,
+        "ddr_active_pd_cycles": 60760492
+      },
+      "loan": 224
+    },
+    "4096x4096x4096": {
+      "before": {
+        "total_cycles": 1258049698,
+        "matrix_cycles": 1258048361,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 762157306,
+        "frontend_groups": 11448320,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 2097152,
+        "read_requests": 30062592,
+        "write_requests": 524288,
+        "logical_read_bytes": 1924005888,
+        "controller_cycles": {
+          "controller_0": 1337,
+          "controller_1": 2097152,
+          "controller_2": 2097152,
+          "controller_3": 1253854057
+        },
+        "aggregate_segment_metrics": [
+          1251756905,
+          1114072681,
+          59139328,
+          71303168,
+          3047424,
+          1998848
+        ],
+        "ddr_acts": 11773494,
+        "ddr_active_cycles": 2996724029,
+        "ddr_refreshes": 645153,
+        "ddr_active_pd_cycles": 270215317
+      },
+      "after": {
+        "total_cycles": 1145811997,
+        "matrix_cycles": 1145810745,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 678776701,
+        "frontend_groups": 7806976,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 2097152,
+        "read_requests": 26421248,
+        "write_requests": 524288,
+        "logical_read_bytes": 1690959872,
+        "controller_cycles": {
+          "controller_0": 1252,
+          "controller_1": 2097152,
+          "controller_2": 2097152,
+          "controller_3": 1141616441
+        },
+        "aggregate_segment_metrics": [
+          1139519289,
+          997966137,
+          63008256,
+          71303168,
+          3047424,
+          1998848
+        ],
+        "ddr_acts": 11008395,
+        "ddr_active_cycles": 2729758353,
+        "ddr_refreshes": 587595,
+        "ddr_active_pd_cycles": 237525567
+      },
+      "loan": 224
+    },
+    "4096x5120x5120": {
+      "before": {
+        "total_cycles": 2515408342,
+        "matrix_cycles": 2515407076,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 1603433997,
+        "frontend_groups": 35172352,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 3276800,
+        "read_requests": 64403456,
+        "write_requests": 655360,
+        "logical_read_bytes": 4121821184,
+        "controller_cycles": {
+          "controller_0": 1266,
+          "controller_1": 3276800,
+          "controller_2": 3276800,
+          "controller_3": 2508853476
+        },
+        "aggregate_segment_metrics": [
+          2505576676,
+          2309762020,
+          74040576,
+          111411200,
+          3809280,
+          2498560
+        ],
+        "ddr_acts": 23341209,
+        "ddr_active_cycles": 5985187070,
+        "ddr_refreshes": 1289952,
+        "ddr_active_pd_cycles": 577661857
+      },
+      "after": {
+        "total_cycles": 1862702898,
+        "matrix_cycles": 1862701510,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 1116155067,
+        "frontend_groups": 14331904,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 3276800,
+        "read_requests": 43563008,
+        "write_requests": 655360,
+        "logical_read_bytes": 2788032512,
+        "controller_cycles": {
+          "controller_0": 1388,
+          "controller_1": 3276800,
+          "controller_2": 3276800,
+          "controller_3": 1856147910
+        },
+        "aggregate_segment_metrics": [
+          1852871110,
+          1634913478,
+          96183552,
+          111411200,
+          3809280,
+          2498560
+        ],
+        "ddr_acts": 18207382,
+        "ddr_active_cycles": 4435323348,
+        "ddr_refreshes": 955232,
+        "ddr_active_pd_cycles": 391255093
+      },
+      "loan": 1024
+    },
+    "4096x11008x4096": {
+      "before": {
+        "total_cycles": 3411660595,
+        "matrix_cycles": 3411659065,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 2085985515,
+        "frontend_groups": 30027776,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 5636096,
+        "read_requests": 80492544,
+        "write_requests": 1409024,
+        "logical_read_bytes": 5151522816,
+        "controller_cycles": {
+          "controller_0": 1530,
+          "controller_1": 5636096,
+          "controller_2": 5636096,
+          "controller_3": 3400386873
+        },
+        "aggregate_segment_metrics": [
+          3394750777,
+          3023938617,
+          159722752,
+          191627264,
+          8189952,
+          5371904
+        ],
+        "ddr_acts": 35760897,
+        "ddr_active_cycles": 8125704388,
+        "ddr_refreshes": 1749569,
+        "ddr_active_pd_cycles": 722089207
+      },
+      "after": {
+        "total_cycles": 3109050680,
+        "matrix_cycles": 3109049295,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 1861692262,
+        "frontend_groups": 20193280,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 5636096,
+        "read_requests": 70658048,
+        "write_requests": 1409024,
+        "logical_read_bytes": 4522115072,
+        "controller_cycles": {
+          "controller_0": 1385,
+          "controller_1": 5636096,
+          "controller_2": 5636096,
+          "controller_3": 3097777103
+        },
+        "aggregate_segment_metrics": [
+          3092141007,
+          2710879695,
+          170171904,
+          191627264,
+          8189952,
+          5371904
+        ],
+        "ddr_acts": 33828664,
+        "ddr_active_cycles": 7406838351,
+        "ddr_refreshes": 1594384,
+        "ddr_active_pd_cycles": 633671284
+      },
+      "loan": 224
+    },
+    "4096x13824x5120": {
+      "before": {
+        "total_cycles": 6797297398,
+        "matrix_cycles": 6797295934,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 4342099025,
+        "frontend_groups": 94220288,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 8847360,
+        "read_requests": 173586432,
+        "write_requests": 1769472,
+        "logical_read_bytes": 11109531648,
+        "controller_cycles": {
+          "controller_0": 1464,
+          "controller_1": 8847360,
+          "controller_2": 8847360,
+          "controller_3": 6779601214
+        },
+        "aggregate_segment_metrics": [
+          6770753854,
+          6241262654,
+          200701184,
+          300810240,
+          10285056,
+          6746112
+        ],
+        "ddr_acts": 63993590,
+        "ddr_active_cycles": 16173669363,
+        "ddr_refreshes": 3485793,
+        "ddr_active_pd_cycles": 1557050049
+      },
+      "after": {
+        "total_cycles": 5028255448,
+        "matrix_cycles": 5028253984,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 3021575813,
+        "frontend_groups": 37728256,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 8847360,
+        "read_requests": 117094400,
+        "write_requests": 1769472,
+        "logical_read_bytes": 7494041600,
+        "controller_cycles": {
+          "controller_0": 1464,
+          "controller_1": 8847360,
+          "controller_2": 8847360,
+          "controller_3": 5010559264
+        },
+        "aggregate_segment_metrics": [
+          5001711904,
+          4412197920,
+          260723968,
+          300810240,
+          10285056,
+          6746112
+        ],
+        "ddr_acts": 50136314,
+        "ddr_active_cycles": 11973050455,
+        "ddr_refreshes": 2578592,
+        "ddr_active_pd_cycles": 1051740681
+      },
+      "loan": 1024
+    },
+    "4096x4096x11008": {
+      "before": {
+        "total_cycles": 6832960588,
+        "matrix_cycles": 6832959182,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 4755080116,
+        "frontend_groups": 124694528,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 5636096,
+        "read_requests": 175159296,
+        "write_requests": 524288,
+        "logical_read_bytes": 11210194944,
+        "controller_cycles": {
+          "controller_0": 1406,
+          "controller_1": 5636096,
+          "controller_2": 5636096,
+          "controller_3": 6821686990
+        },
+        "aggregate_segment_metrics": [
+          6816050894,
+          6550964686,
+          59139328,
+          191627264,
+          3047424,
+          1998848
+        ],
+        "ddr_acts": 91946859,
+        "ddr_active_cycles": 16286623164,
+        "ddr_refreshes": 3504082,
+        "ddr_active_pd_cycles": 1572408187
+      },
+      "after": {
+        "total_cycles": 6703854798,
+        "matrix_cycles": 6703853387,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 4654876057,
+        "frontend_groups": 121053184,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 5636096,
+        "read_requests": 171517952,
+        "write_requests": 524288,
+        "logical_read_bytes": 10977148928,
+        "controller_cycles": {
+          "controller_0": 1411,
+          "controller_1": 5636096,
+          "controller_2": 5636096,
+          "controller_3": 6692581195
+        },
+        "aggregate_segment_metrics": [
+          6686945099,
+          6417989963,
+          63008256,
+          191627264,
+          3047424,
+          1998848
+        ],
+        "ddr_acts": 89914212,
+        "ddr_active_cycles": 15978847346,
+        "ddr_refreshes": 3437874,
+        "ddr_active_pd_cycles": 1540081381
+      },
+      "loan": 224
+    },
+    "4096x5120x13824": {
+      "before": {
+        "total_cycles": 10872017394,
+        "matrix_cycles": 10872016001,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 7469915210,
+        "frontend_groups": 213430272,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 8847360,
+        "read_requests": 292796416,
+        "write_requests": 655360,
+        "logical_read_bytes": 18738970624,
+        "controller_cycles": {
+          "controller_0": 1393,
+          "controller_1": 8847360,
+          "controller_2": 8847360,
+          "controller_3": 10854321281
+        },
+        "aggregate_segment_metrics": [
+          10845473921,
+          10449119105,
+          74040576,
+          300810240,
+          3809280,
+          2498560
+        ],
+        "ddr_acts": 121601823,
+        "ddr_active_cycles": 25690895995,
+        "ddr_refreshes": 5575393,
+        "ddr_active_pd_cycles": 2622437332
+      },
+      "after": {
+        "total_cycles": 10720383444,
+        "matrix_cycles": 10720382051,
+        "request_stall_cycles": 0,
+        "response_wait_cycles": 7354454252,
+        "frontend_groups": 208871424,
+        "GB_hits": 520192,
+        "GB_fills": 4096,
+        "output_fifo_high_water": 64,
+        "scratch_high_water": 1,
+        "segments": 8847360,
+        "read_requests": 288237568,
+        "write_requests": 655360,
+        "logical_read_bytes": 18447204352,
+        "controller_cycles": {
+          "controller_0": 1393,
+          "controller_1": 8847360,
+          "controller_2": 8847360,
+          "controller_3": 10702687331
+        },
+        "aggregate_segment_metrics": [
+          10693839971,
+          10292641379,
+          78884352,
+          300810240,
+          3809280,
+          2498560
+        ],
+        "ddr_acts": 119851767,
+        "ddr_active_cycles": 25334434195,
+        "ddr_refreshes": 5497632,
+        "ddr_active_pd_cycles": 2581649874
+      },
+      "loan": 224
+    }
+  }
+}

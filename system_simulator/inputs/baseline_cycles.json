@@ -1,0 +1,6316 @@
+{
+  "shape_counters": {
+    "wide": {
+      "4096x4096x4096": {
+        "cycles": 5038925171,
+        "reads": 36700160,
+        "writes": 1048576,
+        "bursts": 4014080,
+        "blocked": 0,
+        "foreground_wait": 97772914,
+        "background_wait": 939841107,
+        "refreshes": 2584064,
+        "activates": 35916036,
+        "active_ticks": 6816014211,
+        "power_down_ticks": 328936775
+      },
+      "4096x11008x4096": {
+        "cycles": 13558896267,
+        "reads": 98959360,
+        "writes": 2818048,
+        "bursts": 10787840,
+        "blocked": 0,
+        "foreground_wait": 278863498,
+        "background_wait": 2526829566,
+        "refreshes": 6953280,
+        "activates": 97184133,
+        "active_ticks": 18363053929,
+        "power_down_ticks": 887203495
+      },
+      "4096x4096x11008": {
+        "cycles": 13518461327,
+        "reads": 98631680,
+        "writes": 1048576,
+        "bursts": 10797056,
+        "blocked": 0,
+        "foreground_wait": 223760782,
+        "background_wait": 2528414295,
+        "refreshes": 6932544,
+        "activates": 97075491,
+        "active_ticks": 18222127286,
+        "power_down_ticks": 884073571
+      },
+      "1x32000x4096": {
+        "cycles": 78395195,
+        "reads": 2176128,
+        "writes": 2000,
+        "bursts": 255000,
+        "blocked": 9141569,
+        "foreground_wait": 384985,
+        "background_wait": 50623251,
+        "refreshes": 40202,
+        "activates": 864803,
+        "active_ticks": 186861950,
+        "power_down_ticks": 19512548
+      },
+      "1x4096x4096": {
+        "cycles": 10039158,
+        "reads": 278656,
+        "writes": 256,
+        "bursts": 32640,
+        "blocked": 1170576,
+        "foreground_wait": 52837,
+        "background_wait": 6480107,
+        "refreshes": 5148,
+        "activates": 110865,
+        "active_ticks": 23929189,
+        "power_down_ticks": 2498666
+      },
+      "1x11008x4096": {
+        "cycles": 26971363,
+        "reads": 748672,
+        "writes": 688,
+        "bursts": 87720,
+        "blocked": 3145062,
+        "foreground_wait": 135068,
+        "background_wait": 17414540,
+        "refreshes": 13831,
+        "activates": 297617,
+        "active_ticks": 64288625,
+        "power_down_ticks": 6713168
+      },
+      "1x4096x11008": {
+        "cycles": 26931780,
+        "reads": 748888,
+        "writes": 256,
+        "bursts": 87936,
+        "blocked": 3187056,
+        "foreground_wait": 53275,
+        "background_wait": 17483768,
+        "refreshes": 13811,
+        "activates": 297412,
+        "active_ticks": 64191188,
+        "power_down_ticks": 6712184
+      },
+      "4096x1024x4096": {
+        "cycles": 1265222589,
+        "reads": 9437184,
+        "writes": 262144,
+        "bursts": 1003520,
+        "blocked": 0,
+        "foreground_wait": 29385660,
+        "background_wait": 234997680,
+        "refreshes": 648832,
+        "activates": 8982146,
+        "active_ticks": 1717225622,
+        "power_down_ticks": 84602206
+      },
+      "4096x14336x4096": {
+        "cycles": 17653709173,
+        "reads": 128450560,
+        "writes": 3670016,
+        "bursts": 14049280,
+        "blocked": 0,
+        "foreground_wait": 359676276,
+        "background_wait": 3287678675,
+        "refreshes": 9053184,
+        "activates": 126835972,
+        "active_ticks": 23888062988,
+        "power_down_ticks": 1151475911
+      },
+      "4096x4096x14336": {
+        "cycles": 17598796735,
+        "reads": 128450560,
+        "writes": 1048576,
+        "bursts": 14057472,
+        "blocked": 0,
+        "foreground_wait": 276419518,
+        "background_wait": 3288814959,
+        "refreshes": 9025023,
+        "activates": 125860096,
+        "active_ticks": 23638277898,
+        "power_down_ticks": 1151203077
+      },
+      "1x128256x4096": {
+        "cycles": 314192358,
+        "reads": 8721536,
+        "writes": 8016,
+        "bursts": 1022040,
+        "blocked": 36637462,
+        "foreground_wait": 1531311,
+        "background_wait": 202896377,
+        "refreshes": 161124,
+        "activates": 3465513,
+        "active_ticks": 748905637,
+        "power_down_ticks": 78202316
+      },
+      "1x1024x4096": {
+        "cycles": 2513739,
+        "reads": 69760,
+        "writes": 64,
+        "bursts": 8160,
+        "blocked": 292984,
+        "foreground_wait": 16338,
+        "background_wait": 1620304,
+        "refreshes": 1289,
+        "activates": 27875,
+        "active_ticks": 5991671,
+        "power_down_ticks": 625656
+      },
+      "1x14336x4096": {
+        "cycles": 35123958,
+        "reads": 974976,
+        "writes": 896,
+        "bursts": 114240,
+        "blocked": 4095680,
+        "foreground_wait": 174773,
+        "background_wait": 22679387,
+        "refreshes": 18012,
+        "activates": 387537,
+        "active_ticks": 83721061,
+        "power_down_ticks": 8742266
+      },
+      "1x4096x14336": {
+        "cycles": 35081058,
+        "reads": 975744,
+        "writes": 256,
+        "bursts": 114432,
+        "blocked": 4089457,
+        "foreground_wait": 131312,
+        "background_wait": 22686957,
+        "refreshes": 17990,
+        "activates": 386791,
+        "active_ticks": 83565928,
+        "power_down_ticks": 8748395
+      },
+      "4096x4672x4608": {
+        "cycles": 6471536075,
+        "reads": 47517696,
+        "writes": 1196032,
+        "bursts": 5157888,
+        "blocked": 0,
+        "foreground_wait": 135234250,
+        "background_wait": 1207897091,
+        "refreshes": 3318736,
+        "activates": 46730345,
+        "active_ticks": 8778438083,
+        "power_down_ticks": 425994407
+      },
+      "4096x18176x4608": {
+        "cycles": 25143331917,
+        "reads": 183287808,
+        "writes": 4653056,
+        "bursts": 20066304,
+        "blocked": 0,
+        "foreground_wait": 495812684,
+        "background_wait": 4696610749,
+        "refreshes": 12894016,
+        "activates": 181209538,
+        "active_ticks": 34056944742,
+        "power_down_ticks": 1643045593
+      },
+      "4096x4544x4608": {
+        "cycles": 6295270956,
+        "reads": 46264320,
+        "writes": 1163264,
+        "bursts": 5016576,
+        "blocked": 0,
+        "foreground_wait": 132464939,
+        "background_wait": 1175206782,
+        "refreshes": 3228344,
+        "activates": 45439858,
+        "active_ticks": 8541423093,
+        "power_down_ticks": 414757522
+      },
+      "4096x4544x18176": {
+        "cycles": 24833966565,
+        "reads": 182487040,
+        "writes": 1163264,
+        "bursts": 19775488,
+        "blocked": 0,
+        "foreground_wait": 464694500,
+        "background_wait": 4623650388,
+        "refreshes": 12735367,
+        "activates": 180448114,
+        "active_ticks": 33454892871,
+        "power_down_ticks": 1635954930
+      },
+      "1x65024x4608": {
+        "cycles": 179304639,
+        "reads": 4974480,
+        "writes": 4064,
+        "bursts": 583184,
+        "blocked": 21185753,
+        "foreground_wait": 686933,
+        "background_wait": 115974642,
+        "refreshes": 91951,
+        "activates": 1980199,
+        "active_ticks": 427388647,
+        "power_down_ticks": 44599740
+      },
+      "1x4672x4608": {
+        "cycles": 12888734,
+        "reads": 357552,
+        "writes": 292,
+        "bursts": 41902,
+        "blocked": 1522632,
+        "foreground_wait": 53885,
+        "background_wait": 8333095,
+        "refreshes": 6609,
+        "activates": 142524,
+        "active_ticks": 30721419,
+        "power_down_ticks": 3205773
+      },
+      "1x18176x4608": {
+        "cycles": 50124939,
+        "reads": 1390608,
+        "writes": 1136,
+        "bursts": 163016,
+        "blocked": 5922272,
+        "foreground_wait": 195578,
+        "background_wait": 32418306,
+        "refreshes": 25705,
+        "activates": 553714,
+        "active_ticks": 119477239,
+        "power_down_ticks": 12467868
+      },
+      "1x4544x4608": {
+        "cycles": 12535784,
+        "reads": 347760,
+        "writes": 284,
+        "bursts": 40754,
+        "blocked": 1480898,
+        "foreground_wait": 52573,
+        "background_wait": 8104766,
+        "refreshes": 6428,
+        "activates": 138629,
+        "active_ticks": 29880131,
+        "power_down_ticks": 3117982
+      },
+      "1x4544x18176": {
+        "cycles": 49445928,
+        "reads": 1372856,
+        "writes": 284,
+        "bursts": 161028,
+        "blocked": 5873458,
+        "foreground_wait": 165767,
+        "background_wait": 32057017,
+        "refreshes": 25356,
+        "activates": 551887,
+        "active_ticks": 117839100,
+        "power_down_ticks": 12304383
+      },
+      "1x32768x4096": {
+        "cycles": 80276563,
+        "reads": 2228352,
+        "writes": 2048,
+        "bursts": 261120,
+        "blocked": 9360908,
+        "foreground_wait": 394182,
+        "background_wait": 51838010,
+        "refreshes": 41167,
+        "activates": 885545,
+        "active_ticks": 191346353,
+        "power_down_ticks": 19980818
+      },
+      "4096x16384x4096": {
+        "cycles": 20179661279,
+        "reads": 146800640,
+        "writes": 4194304,
+        "bursts": 16056320,
+        "blocked": 0,
+        "foreground_wait": 415052254,
+        "background_wait": 3758629886,
+        "refreshes": 10348544,
+        "activates": 145242117,
+        "active_ticks": 27316691939,
+        "power_down_ticks": 1316137085
+      },
+      "4096x4096x16384": {
+        "cycles": 20106278927,
+        "reads": 146800640,
+        "writes": 1048576,
+        "bursts": 16072704,
+        "blocked": 0,
+        "foreground_wait": 314374158,
+        "background_wait": 3758007568,
+        "refreshes": 10310912,
+        "activates": 143994106,
+        "active_ticks": 27014315961,
+        "power_down_ticks": 1315925491
+      },
+      "1x50272x4096": {
+        "cycles": 123155929,
+        "reads": 3418624,
+        "writes": 3142,
+        "bursts": 400605,
+        "blocked": 14361114,
+        "foreground_wait": 602546,
+        "background_wait": 79528886,
+        "refreshes": 63156,
+        "activates": 1358498,
+        "active_ticks": 293553183,
+        "power_down_ticks": 30653400
+      },
+      "1x16384x4096": {
+        "cycles": 40140939,
+        "reads": 1114240,
+        "writes": 1024,
+        "bursts": 130560,
+        "blocked": 4680640,
+        "foreground_wait": 199242,
+        "background_wait": 25919224,
+        "refreshes": 20585,
+        "activates": 442883,
+        "active_ticks": 95679479,
+        "power_down_ticks": 9991056
+      },
+      "1x4096x16384": {
+        "cycles": 40079534,
+        "reads": 1115136,
+        "writes": 256,
+        "bursts": 130816,
+        "blocked": 4674681,
+        "foreground_wait": 136628,
+        "background_wait": 25939032,
+        "refreshes": 20553,
+        "activates": 442148,
+        "active_ticks": 95505781,
+        "power_down_ticks": 10010605
+      },
+      "4096x5120x5120": {
+        "cycles": 7882118363,
+        "reads": 57671680,
+        "writes": 1310720,
+        "bursts": 6266880,
+        "blocked": 0,
+        "foreground_wait": 151041242,
+        "background_wait": 1468748396,
+        "refreshes": 4042111,
+        "activates": 56118019,
+        "active_ticks": 10633204823,
+        "power_down_ticks": 516825941
+      },
+      "4096x13824x5120": {
+        "cycles": 21284515573,
+        "reads": 154992640,
+        "writes": 3538944,
+        "bursts": 16920576,
+        "blocked": 0,
+        "foreground_wait": 412116724,
+        "background_wait": 3959860793,
+        "refreshes": 10915136,
+        "activates": 152461763,
+        "active_ticks": 28721184432,
+        "power_down_ticks": 1389607238
+      },
+      "4096x5120x13824": {
+        "cycles": 21218994197,
+        "reads": 155713536,
+        "writes": 1310720,
+        "bursts": 16957440,
+        "blocked": 0,
+        "foreground_wait": 351641620,
+        "background_wait": 3967188692,
+        "refreshes": 10881535,
+        "activates": 151926728,
+        "active_ticks": 28564722298,
+        "power_down_ticks": 1395662949
+      },
+      "1x32000x5120": {
+        "cycles": 97993908,
+        "reads": 2720160,
+        "writes": 2000,
+        "bursts": 319000,
+        "blocked": 11567501,
+        "foreground_wait": 341606,
+        "background_wait": 63413241,
+        "refreshes": 50253,
+        "activates": 1081380,
+        "active_ticks": 233577213,
+        "power_down_ticks": 24406359
+      },
+      "1x5120x5120": {
+        "cycles": 15684408,
+        "reads": 435360,
+        "writes": 320,
+        "bursts": 51040,
+        "blocked": 1850591,
+        "foreground_wait": 59576,
+        "background_wait": 10145901,
+        "refreshes": 8043,
+        "activates": 173235,
+        "active_ticks": 37385133,
+        "power_down_ticks": 3906159
+      },
+      "1x13824x5120": {
+        "cycles": 42337008,
+        "reads": 1175200,
+        "writes": 864,
+        "bursts": 137808,
+        "blocked": 4997019,
+        "foreground_wait": 150900,
+        "background_wait": 27394373,
+        "refreshes": 21711,
+        "activates": 467301,
+        "active_ticks": 100913997,
+        "power_down_ticks": 10544319
+      },
+      "1x5120x13824": {
+        "cycles": 42299958,
+        "reads": 1176336,
+        "writes": 320,
+        "bursts": 137920,
+        "blocked": 4930835,
+        "foreground_wait": 170162,
+        "background_wait": 27346440,
+        "refreshes": 21692,
+        "activates": 466924,
+        "active_ticks": 100755624,
+        "power_down_ticks": 10546878
+      }
+    },
+    "olive": {
+      "4096x4096x4096": {
+        "cycles": 4809293067,
+        "reads": 19922944,
+        "writes": 1048576,
+        "bursts": 1982464,
+        "blocked": 0,
+        "foreground_wait": 80084234,
+        "background_wait": 495429173,
+        "refreshes": 2466304,
+        "activates": 19128573,
+        "active_ticks": 3881765299,
+        "power_down_ticks": 178783214
+      },
+      "4096x11008x4096": {
+        "cycles": 12942322525,
+        "reads": 53870592,
+        "writes": 2818048,
+        "bursts": 5327872,
+        "blocked": 0,
+        "foreground_wait": 231908188,
+        "background_wait": 1331802886,
+        "refreshes": 6637088,
+        "activates": 52094211,
+        "active_ticks": 10478158788,
+        "power_down_ticks": 483363351
+      },
+      "4096x4096x11008": {
+        "cycles": 12872870179,
+        "reads": 53542912,
+        "writes": 1048576,
+        "bursts": 5357568,
+        "blocked": 0,
+        "foreground_wait": 168759586,
+        "background_wait": 1342031052,
+        "refreshes": 6601471,
+        "activates": 51984769,
+        "active_ticks": 10359139789,
+        "power_down_ticks": 480063476
+      },
+      "1x4096x4096": {
+        "cycles": 19921718,
+        "reads": 147584,
+        "writes": 256,
+        "bursts": 16256,
+        "blocked": 0,
+        "foreground_wait": 47029,
+        "background_wait": 4059956,
+        "refreshes": 10216,
+        "activates": 147840,
+        "active_ticks": 27178437,
+        "power_down_ticks": 1323787
+      },
+      "1x11008x4096": {
+        "cycles": 53533539,
+        "reads": 396416,
+        "writes": 688,
+        "bursts": 43688,
+        "blocked": 0,
+        "foreground_wait": 120962,
+        "background_wait": 10910668,
+        "refreshes": 27453,
+        "activates": 397104,
+        "active_ticks": 73024107,
+        "power_down_ticks": 3555853
+      },
+      "1x4096x11008": {
+        "cycles": 53462027,
+        "reads": 396632,
+        "writes": 256,
+        "bursts": 43904,
+        "blocked": 0,
+        "foreground_wait": 49666,
+        "background_wait": 10957858,
+        "refreshes": 27416,
+        "activates": 396888,
+        "active_ticks": 73098911,
+        "power_down_ticks": 3556915
+      },
+      "4096x1024x4096": {
+        "cycles": 1207813861,
+        "reads": 5242880,
+        "writes": 262144,
+        "bursts": 495616,
+        "blocked": 0,
+        "foreground_wait": 24979172,
+        "background_wait": 124196241,
+        "refreshes": 619391,
+        "activates": 4784765,
+        "active_ticks": 984561718,
+        "power_down_ticks": 47045502
+      },
+      "4096x14336x4096": {
+        "cycles": 16850995415,
+        "reads": 69730304,
+        "writes": 3670016,
+        "bursts": 6938624,
+        "blocked": 0,
+        "foreground_wait": 298764502,
+        "background_wait": 1734506712,
+        "refreshes": 8641536,
+        "activates": 68128252,
+        "active_ticks": 13636190393,
+        "power_down_ticks": 625693175
+      },
+      "4096x4096x14336": {
+        "cycles": 16750905535,
+        "reads": 69730304,
+        "writes": 1048576,
+        "bursts": 6979584,
+        "blocked": 0,
+        "foreground_wait": 203917502,
+        "background_wait": 1743971328,
+        "refreshes": 8590207,
+        "activates": 67157118,
+        "active_ticks": 13411237607,
+        "power_down_ticks": 625572354
+      },
+      "1x1024x4096": {
+        "cycles": 4983208,
+        "reads": 36992,
+        "writes": 64,
+        "bursts": 4064,
+        "blocked": 0,
+        "foreground_wait": 14247,
+        "background_wait": 1015302,
+        "refreshes": 2555,
+        "activates": 37056,
+        "active_ticks": 6803725,
+        "power_down_ticks": 331775
+      },
+      "1x14336x4096": {
+        "cycles": 69716918,
+        "reads": 516224,
+        "writes": 896,
+        "bursts": 56896,
+        "blocked": 0,
+        "foreground_wait": 156469,
+        "background_wait": 14209132,
+        "refreshes": 35752,
+        "activates": 517120,
+        "active_ticks": 95097245,
+        "power_down_ticks": 4630531
+      },
+      "1x4096x14336": {
+        "cycles": 69614333,
+        "reads": 516544,
+        "writes": 256,
+        "bursts": 57216,
+        "blocked": 0,
+        "foreground_wait": 54204,
+        "background_wait": 14276307,
+        "refreshes": 35699,
+        "activates": 516800,
+        "active_ticks": 95199927,
+        "power_down_ticks": 4631708
+      },
+      "4096x4544x4608": {
+        "cycles": 6000384387,
+        "reads": 25325568,
+        "writes": 1163264,
+        "bursts": 2490112,
+        "blocked": 0,
+        "foreground_wait": 111437698,
+        "background_wait": 621942774,
+        "refreshes": 3077120,
+        "activates": 24541504,
+        "active_ticks": 4890256432,
+        "power_down_ticks": 227278353
+      },
+      "4096x4544x18176": {
+        "cycles": 23642157525,
+        "reads": 99895296,
+        "writes": 1163264,
+        "bursts": 9815040,
+        "blocked": 0,
+        "foreground_wait": 358283476,
+        "background_wait": 2460276054,
+        "refreshes": 12124183,
+        "activates": 97829354,
+        "active_ticks": 19119591687,
+        "power_down_ticks": 895683963
+      },
+      "4096x4672x4608": {
+        "cycles": 6168115587,
+        "reads": 25989120,
+        "writes": 1196032,
+        "bursts": 2560256,
+        "blocked": 0,
+        "foreground_wait": 113384322,
+        "background_wait": 639751262,
+        "refreshes": 3163136,
+        "activates": 25238656,
+        "active_ticks": 5025858584,
+        "power_down_ticks": 233221129
+      },
+      "4096x18176x4608": {
+        "cycles": 23961226053,
+        "reads": 99532800,
+        "writes": 4653056,
+        "bursts": 9960448,
+        "blocked": 0,
+        "foreground_wait": 409033540,
+        "background_wait": 2485708896,
+        "refreshes": 12287808,
+        "activates": 97504833,
+        "active_ticks": 19459790175,
+        "power_down_ticks": 893128851
+      },
+      "1x4544x4608": {
+        "cycles": 24855270,
+        "reads": 184176,
+        "writes": 284,
+        "bursts": 20306,
+        "blocked": 0,
+        "foreground_wait": 50845,
+        "background_wait": 5067137,
+        "refreshes": 12746,
+        "activates": 184460,
+        "active_ticks": 33898293,
+        "power_down_ticks": 1651783
+      },
+      "1x4544x18176": {
+        "cycles": 97899939,
+        "reads": 726472,
+        "writes": 284,
+        "bursts": 80514,
+        "blocked": 0,
+        "foreground_wait": 61938,
+        "background_wait": 20092560,
+        "refreshes": 50205,
+        "activates": 726756,
+        "active_ticks": 133876115,
+        "power_down_ticks": 6516038
+      },
+      "1x4672x4608": {
+        "cycles": 25555308,
+        "reads": 189360,
+        "writes": 292,
+        "bursts": 20878,
+        "blocked": 0,
+        "foreground_wait": 52179,
+        "background_wait": 5210024,
+        "refreshes": 13105,
+        "activates": 189652,
+        "active_ticks": 34853747,
+        "power_down_ticks": 1698329
+      },
+      "1x18176x4608": {
+        "cycles": 99410658,
+        "reads": 736272,
+        "writes": 1136,
+        "bursts": 81224,
+        "blocked": 0,
+        "foreground_wait": 194257,
+        "background_wait": 20264987,
+        "refreshes": 50979,
+        "activates": 737408,
+        "active_ticks": 135510065,
+        "power_down_ticks": 6606061
+      },
+      "4096x4096x16384": {
+        "cycles": 19140325971,
+        "reads": 79691776,
+        "writes": 1048576,
+        "bursts": 7979008,
+        "blocked": 0,
+        "foreground_wait": 229782098,
+        "background_wait": 1993104610,
+        "refreshes": 9815551,
+        "activates": 76859651,
+        "active_ticks": 15311523167,
+        "power_down_ticks": 714796939
+      },
+      "4096x16384x4096": {
+        "cycles": 19261133543,
+        "reads": 79691776,
+        "writes": 4194304,
+        "bursts": 7929856,
+        "blocked": 0,
+        "foreground_wait": 344298214,
+        "background_wait": 1983149337,
+        "refreshes": 9877504,
+        "activates": 78095363,
+        "active_ticks": 15595365696,
+        "power_down_ticks": 715031579
+      },
+      "1x4096x16384": {
+        "cycles": 79553642,
+        "reads": 590336,
+        "writes": 256,
+        "bursts": 65408,
+        "blocked": 0,
+        "foreground_wait": 56425,
+        "background_wait": 16326626,
+        "refreshes": 40796,
+        "activates": 590592,
+        "active_ticks": 108835238,
+        "power_down_ticks": 5294182
+      },
+      "1x16384x4096": {
+        "cycles": 79676008,
+        "reads": 589952,
+        "writes": 1024,
+        "bursts": 65024,
+        "blocked": 0,
+        "foreground_wait": 178407,
+        "background_wait": 16239066,
+        "refreshes": 40859,
+        "activates": 590976,
+        "active_ticks": 108681937,
+        "power_down_ticks": 5291891
+      },
+      "4096x5120x5120": {
+        "cycles": 7495487963,
+        "reads": 31457280,
+        "writes": 1310720,
+        "bursts": 3112960,
+        "blocked": 0,
+        "foreground_wait": 116584922,
+        "background_wait": 775513229,
+        "refreshes": 3843839,
+        "activates": 29897212,
+        "active_ticks": 6039037679,
+        "power_down_ticks": 282280458
+      },
+      "4096x13824x5120": {
+        "cycles": 20244555987,
+        "reads": 84213760,
+        "writes": 3538944,
+        "bursts": 8404992,
+        "blocked": 0,
+        "foreground_wait": 322982098,
+        "background_wait": 2100755764,
+        "refreshes": 10381823,
+        "activates": 81703545,
+        "active_ticks": 16375874640,
+        "power_down_ticks": 755676844
+      },
+      "4096x5120x13824": {
+        "cycles": 20205745233,
+        "reads": 84934656,
+        "writes": 1310720,
+        "bursts": 8417280,
+        "blocked": 0,
+        "foreground_wait": 264072272,
+        "background_wait": 2105443750,
+        "refreshes": 10361920,
+        "activates": 81134248,
+        "active_ticks": 16244654507,
+        "power_down_ticks": 762039981
+      },
+      "1x5120x5120": {
+        "cycles": 31109920,
+        "reads": 230560,
+        "writes": 320,
+        "bursts": 25440,
+        "blocked": 0,
+        "foreground_wait": 55999,
+        "background_wait": 6352002,
+        "refreshes": 15953,
+        "activates": 230880,
+        "active_ticks": 42470554,
+        "power_down_ticks": 2067574
+      },
+      "1x13824x5120": {
+        "cycles": 83988837,
+        "reads": 622240,
+        "writes": 864,
+        "bursts": 68688,
+        "blocked": 0,
+        "foreground_wait": 144068,
+        "background_wait": 17148383,
+        "refreshes": 43071,
+        "activates": 623104,
+        "active_ticks": 114640457,
+        "power_down_ticks": 5579920
+      },
+      "1x5120x13824": {
+        "cycles": 83910273,
+        "reads": 622512,
+        "writes": 320,
+        "bursts": 68960,
+        "blocked": 0,
+        "foreground_wait": 65776,
+        "background_wait": 17206130,
+        "refreshes": 43030,
+        "activates": 622832,
+        "active_ticks": 114722271,
+        "power_down_ticks": 5582448
+      }
+    },
+    "ant8": {
+      "4096x4096x4096": {
+        "cycles": 4702463935,
+        "reads": 36700160,
+        "writes": 1048576,
+        "bursts": 4014080,
+        "blocked": 0,
+        "foreground_wait": 96855998,
+        "background_wait": 936639000,
+        "refreshes": 2411519,
+        "activates": 35897344,
+        "active_ticks": 6741608938,
+        "power_down_ticks": 329165827
+      },
+      "4096x11008x4096": {
+        "cycles": 12657839303,
+        "reads": 98959360,
+        "writes": 2818048,
+        "bursts": 10787840,
+        "blocked": 0,
+        "foreground_wait": 279581894,
+        "background_wait": 2508921146,
+        "refreshes": 6491199,
+        "activates": 97204450,
+        "active_ticks": 18156837733,
+        "power_down_ticks": 887790512
+      },
+      "4096x4096x11008": {
+        "cycles": 12613286335,
+        "reads": 98631680,
+        "writes": 1048576,
+        "bursts": 10797056,
+        "blocked": 0,
+        "foreground_wait": 220361150,
+        "background_wait": 2510059679,
+        "refreshes": 6468351,
+        "activates": 97067968,
+        "active_ticks": 17969172377,
+        "power_down_ticks": 886200548
+      },
+      "1x4096x4096": {
+        "cycles": 9879536,
+        "reads": 278656,
+        "writes": 256,
+        "bursts": 32640,
+        "blocked": 2652353,
+        "foreground_wait": 49838,
+        "background_wait": 6503873,
+        "refreshes": 5066,
+        "activates": 110143,
+        "active_ticks": 23545976,
+        "power_down_ticks": 2500488
+      },
+      "1x11008x4096": {
+        "cycles": 26540336,
+        "reads": 748672,
+        "writes": 688,
+        "bursts": 87720,
+        "blocked": 7124939,
+        "foreground_wait": 127364,
+        "background_wait": 17475899,
+        "refreshes": 13610,
+        "activates": 295639,
+        "active_ticks": 63253784,
+        "power_down_ticks": 6717969
+      },
+      "1x4096x11008": {
+        "cycles": 26513967,
+        "reads": 748888,
+        "writes": 256,
+        "bursts": 87936,
+        "blocked": 7169296,
+        "foreground_wait": 56422,
+        "background_wait": 17545744,
+        "refreshes": 13596,
+        "activates": 295944,
+        "active_ticks": 63194661,
+        "power_down_ticks": 6720063
+      },
+      "4096x1024x4096": {
+        "cycles": 1181606589,
+        "reads": 9437184,
+        "writes": 262144,
+        "bursts": 1003520,
+        "blocked": 0,
+        "foreground_wait": 29655740,
+        "background_wait": 233212713,
+        "refreshes": 605952,
+        "activates": 8985215,
+        "active_ticks": 1698919759,
+        "power_down_ticks": 84667216
+      },
+      "4096x14336x4096": {
+        "cycles": 16479591445,
+        "reads": 128450560,
+        "writes": 3670016,
+        "bursts": 14049280,
+        "blocked": 0,
+        "foreground_wait": 359963668,
+        "background_wait": 3266967788,
+        "refreshes": 8451072,
+        "activates": 126831490,
+        "active_ticks": 23630268028,
+        "power_down_ticks": 1152157891
+      },
+      "4096x4096x14336": {
+        "cycles": 16422348861,
+        "reads": 128450560,
+        "writes": 1048576,
+        "bursts": 14057472,
+        "blocked": 0,
+        "foreground_wait": 274376764,
+        "background_wait": 3261648807,
+        "refreshes": 8421717,
+        "activates": 125883061,
+        "active_ticks": 23345002786,
+        "power_down_ticks": 1152293565
+      },
+      "1x1024x4096": {
+        "cycles": 2474787,
+        "reads": 69760,
+        "writes": 64,
+        "bursts": 8160,
+        "blocked": 664561,
+        "foreground_wait": 15409,
+        "background_wait": 1627441,
+        "refreshes": 1269,
+        "activates": 27698,
+        "active_ticks": 5898090,
+        "power_down_ticks": 626040
+      },
+      "1x14336x4096": {
+        "cycles": 34562281,
+        "reads": 974976,
+        "writes": 896,
+        "bursts": 114240,
+        "blocked": 9278511,
+        "foreground_wait": 164665,
+        "background_wait": 22758831,
+        "refreshes": 17724,
+        "activates": 384951,
+        "active_ticks": 82372484,
+        "power_down_ticks": 8748585
+      },
+      "1x4096x14336": {
+        "cycles": 34601281,
+        "reads": 975744,
+        "writes": 256,
+        "bursts": 114432,
+        "blocked": 9351917,
+        "foreground_wait": 123475,
+        "background_wait": 22854893,
+        "refreshes": 17744,
+        "activates": 387447,
+        "active_ticks": 82470981,
+        "power_down_ticks": 8756977
+      },
+      "4096x4672x4608": {
+        "cycles": 6042208143,
+        "reads": 47517696,
+        "writes": 1196032,
+        "bursts": 5157888,
+        "blocked": 0,
+        "foreground_wait": 136477838,
+        "background_wait": 1199907841,
+        "refreshes": 3098568,
+        "activates": 46744905,
+        "active_ticks": 8685258619,
+        "power_down_ticks": 426252463
+      },
+      "4096x18176x4608": {
+        "cycles": 23470325543,
+        "reads": 183287808,
+        "writes": 4653056,
+        "bursts": 20066304,
+        "blocked": 0,
+        "foreground_wait": 497906470,
+        "background_wait": 4666718081,
+        "refreshes": 12036064,
+        "activates": 181239071,
+        "active_ticks": 33700254668,
+        "power_down_ticks": 1644361383
+      },
+      "4096x4544x4608": {
+        "cycles": 5877674622,
+        "reads": 46264320,
+        "writes": 1163264,
+        "bursts": 5016576,
+        "blocked": 0,
+        "foreground_wait": 133643645,
+        "background_wait": 1166860818,
+        "refreshes": 3014192,
+        "activates": 45452024,
+        "active_ticks": 8449467366,
+        "power_down_ticks": 415018427
+      },
+      "4096x4544x18176": {
+        "cycles": 23171367791,
+        "reads": 182487040,
+        "writes": 1163264,
+        "bursts": 19775488,
+        "blocked": 0,
+        "foreground_wait": 453930606,
+        "background_wait": 4601043353,
+        "refreshes": 11882752,
+        "activates": 180455869,
+        "active_ticks": 33094197574,
+        "power_down_ticks": 1638905085
+      },
+      "1x4672x4608": {
+        "cycles": 12683622,
+        "reads": 357552,
+        "writes": 292,
+        "bursts": 41902,
+        "blocked": 3421578,
+        "foreground_wait": 52227,
+        "background_wait": 8366014,
+        "refreshes": 6504,
+        "activates": 141781,
+        "active_ticks": 30230326,
+        "power_down_ticks": 3208429
+      },
+      "1x18176x4608": {
+        "cycles": 49323117,
+        "reads": 1390608,
+        "writes": 1136,
+        "bursts": 163016,
+        "blocked": 13304097,
+        "foreground_wait": 191131,
+        "background_wait": 32539985,
+        "refreshes": 25293,
+        "activates": 550827,
+        "active_ticks": 117556914,
+        "power_down_ticks": 12478243
+      },
+      "1x4544x4608": {
+        "cycles": 12336167,
+        "reads": 347760,
+        "writes": 284,
+        "bursts": 40754,
+        "blocked": 3327568,
+        "foreground_wait": 51086,
+        "background_wait": 8136540,
+        "refreshes": 6326,
+        "activates": 137891,
+        "active_ticks": 29402162,
+        "power_down_ticks": 3120537
+      },
+      "1x4544x18176": {
+        "cycles": 48666793,
+        "reads": 1372856,
+        "writes": 284,
+        "bursts": 161028,
+        "blocked": 13159441,
+        "foreground_wait": 166249,
+        "background_wait": 32160745,
+        "refreshes": 24957,
+        "activates": 546222,
+        "active_ticks": 115995101,
+        "power_down_ticks": 12320742
+      },
+      "4096x16384x4096": {
+        "cycles": 18837811745,
+        "reads": 146800640,
+        "writes": 4194304,
+        "bursts": 16056320,
+        "blocked": 0,
+        "foreground_wait": 415380000,
+        "background_wait": 3732765274,
+        "refreshes": 9660416,
+        "activates": 145208319,
+        "active_ticks": 27015987273,
+        "power_down_ticks": 1317055405
+      },
+      "4096x4096x16384": {
+        "cycles": 18756441535,
+        "reads": 146800640,
+        "writes": 1048576,
+        "bursts": 16072704,
+        "blocked": 0,
+        "foreground_wait": 306714046,
+        "background_wait": 3735775795,
+        "refreshes": 9618687,
+        "activates": 143953918,
+        "active_ticks": 26686653029,
+        "power_down_ticks": 1316533439
+      },
+      "1x16384x4096": {
+        "cycles": 39498761,
+        "reads": 1114240,
+        "writes": 1024,
+        "bursts": 130560,
+        "blocked": 10603720,
+        "foreground_wait": 187584,
+        "background_wait": 26009800,
+        "refreshes": 20255,
+        "activates": 439912,
+        "active_ticks": 94137656,
+        "power_down_ticks": 9998199
+      },
+      "1x4096x16384": {
+        "cycles": 39523436,
+        "reads": 1115136,
+        "writes": 256,
+        "bursts": 130816,
+        "blocked": 10679652,
+        "foreground_wait": 129159,
+        "background_wait": 26115940,
+        "refreshes": 20268,
+        "activates": 442853,
+        "active_ticks": 94201760,
+        "power_down_ticks": 10009334
+      },
+      "4096x5120x5120": {
+        "cycles": 7359705485,
+        "reads": 57671680,
+        "writes": 1310720,
+        "bursts": 6266880,
+        "blocked": 0,
+        "foreground_wait": 152916364,
+        "background_wait": 1456365706,
+        "refreshes": 3774207,
+        "activates": 56148096,
+        "active_ticks": 10518692211,
+        "power_down_ticks": 517374327
+      },
+      "4096x13824x5120": {
+        "cycles": 19868909067,
+        "reads": 154992640,
+        "writes": 3538944,
+        "bursts": 16920576,
+        "blocked": 0,
+        "foreground_wait": 412087818,
+        "background_wait": 3930035308,
+        "refreshes": 10189184,
+        "activates": 152512831,
+        "active_ticks": 28385536020,
+        "power_down_ticks": 1390367775
+      },
+      "4096x5120x13824": {
+        "cycles": 19801952779,
+        "reads": 155713536,
+        "writes": 1310720,
+        "bursts": 16957440,
+        "blocked": 0,
+        "foreground_wait": 350177802,
+        "background_wait": 3938595951,
+        "refreshes": 10154847,
+        "activates": 151935016,
+        "active_ticks": 28225227157,
+        "power_down_ticks": 1396781640
+      },
+      "1x5120x5120": {
+        "cycles": 15436681,
+        "reads": 435360,
+        "writes": 320,
+        "bursts": 51040,
+        "blocked": 4163662,
+        "foreground_wait": 58778,
+        "background_wait": 10186382,
+        "refreshes": 7916,
+        "activates": 172400,
+        "active_ticks": 36792876,
+        "power_down_ticks": 3906481
+      },
+      "1x13824x5120": {
+        "cycles": 41664813,
+        "reads": 1175200,
+        "writes": 864,
+        "bursts": 137808,
+        "blocked": 11237742,
+        "foreground_wait": 149982,
+        "background_wait": 27499086,
+        "refreshes": 21366,
+        "activates": 465027,
+        "active_ticks": 99306953,
+        "power_down_ticks": 10544943
+      },
+      "1x5120x13824": {
+        "cycles": 41716067,
+        "reads": 1176336,
+        "writes": 320,
+        "bursts": 137920,
+        "blocked": 11267418,
+        "foreground_wait": 161688,
+        "background_wait": 27541978,
+        "refreshes": 21392,
+        "activates": 467756,
+        "active_ticks": 99424088,
+        "power_down_ticks": 10558093
+      }
+    },
+    "ant": {
+      "4096x4096x4096": {
+        "cycles": 2664729405,
+        "reads": 19922944,
+        "writes": 1048576,
+        "bursts": 1982464,
+        "blocked": 0,
+        "foreground_wait": 80907068,
+        "background_wait": 494902022,
+        "refreshes": 1366527,
+        "activates": 19138816,
+        "active_ticks": 3558742977,
+        "power_down_ticks": 178700800
+      },
+      "4096x11008x4096": {
+        "cycles": 7177746805,
+        "reads": 53870592,
+        "writes": 2818048,
+        "bursts": 5327872,
+        "blocked": 0,
+        "foreground_wait": 233058676,
+        "background_wait": 1329892294,
+        "refreshes": 3680895,
+        "activates": 52103582,
+        "active_ticks": 9611746414,
+        "power_down_ticks": 483213385
+      },
+      "4096x4096x11008": {
+        "cycles": 7102211935,
+        "reads": 53542912,
+        "writes": 1048576,
+        "bursts": 5357568,
+        "blocked": 0,
+        "foreground_wait": 163827550,
+        "background_wait": 1339702942,
+        "refreshes": 3642159,
+        "activates": 51944591,
+        "active_ticks": 9455720053,
+        "power_down_ticks": 480270677
+      },
+      "1x32000x4096": {
+        "cycles": 41929881,
+        "reads": 1152128,
+        "writes": 2000,
+        "bursts": 127000,
+        "blocked": 17199049,
+        "foreground_wait": 406447,
+        "background_wait": 28248049,
+        "refreshes": 21502,
+        "activates": 566689,
+        "active_ticks": 99927628,
+        "power_down_ticks": 10364598
+      },
+      "1x4096x4096": {
+        "cycles": 5371281,
+        "reads": 147584,
+        "writes": 256,
+        "bursts": 16256,
+        "blocked": 2201521,
+        "foreground_wait": 55903,
+        "background_wait": 3615793,
+        "refreshes": 2754,
+        "activates": 72701,
+        "active_ticks": 12800876,
+        "power_down_ticks": 1327626
+      },
+      "1x11008x4096": {
+        "cycles": 14427081,
+        "reads": 396416,
+        "writes": 688,
+        "bursts": 43688,
+        "blocked": 5916505,
+        "foreground_wait": 142735,
+        "background_wait": 9717361,
+        "refreshes": 7398,
+        "activates": 195065,
+        "active_ticks": 34382732,
+        "power_down_ticks": 3566142
+      },
+      "1x4096x11008": {
+        "cycles": 14404839,
+        "reads": 396632,
+        "writes": 256,
+        "bursts": 43904,
+        "blocked": 5986146,
+        "foreground_wait": 51068,
+        "background_wait": 9805794,
+        "refreshes": 7387,
+        "activates": 194176,
+        "active_ticks": 34329143,
+        "power_down_ticks": 3567879
+      },
+      "4096x1024x4096": {
+        "cycles": 671174251,
+        "reads": 5242880,
+        "writes": 262144,
+        "bursts": 495616,
+        "blocked": 0,
+        "foreground_wait": 24686186,
+        "background_wait": 123851782,
+        "refreshes": 344191,
+        "activates": 4780032,
+        "active_ticks": 903094369,
+        "power_down_ticks": 47058432
+      },
+      "4096x14336x4096": {
+        "cycles": 9345024373,
+        "reads": 69730304,
+        "writes": 3670016,
+        "bursts": 6938624,
+        "blocked": 0,
+        "foreground_wait": 301646196,
+        "background_wait": 1730631028,
+        "refreshes": 4792320,
+        "activates": 68110848,
+        "active_ticks": 12494937037,
+        "power_down_ticks": 625426304
+      },
+      "4096x4096x14336": {
+        "cycles": 9239692397,
+        "reads": 69730304,
+        "writes": 1048576,
+        "bursts": 6979584,
+        "blocked": 0,
+        "foreground_wait": 201557100,
+        "background_wait": 1740911366,
+        "refreshes": 4738303,
+        "activates": 67141888,
+        "active_ticks": 12257240631,
+        "power_down_ticks": 625436160
+      },
+      "1x128256x4096": {
+        "cycles": 168040281,
+        "reads": 4617344,
+        "writes": 8016,
+        "bursts": 509016,
+        "blocked": 68933641,
+        "foreground_wait": 1615663,
+        "background_wait": 113218033,
+        "refreshes": 86174,
+        "activates": 2270721,
+        "active_ticks": 400474956,
+        "power_down_ticks": 41538006
+      },
+      "1x1024x4096": {
+        "cycles": 1346481,
+        "reads": 36992,
+        "writes": 64,
+        "bursts": 4064,
+        "blocked": 550417,
+        "foreground_wait": 17311,
+        "background_wait": 903985,
+        "refreshes": 690,
+        "activates": 18317,
+        "active_ticks": 3208940,
+        "power_down_ticks": 332730
+      },
+      "1x14336x4096": {
+        "cycles": 18787281,
+        "reads": 516224,
+        "writes": 896,
+        "bursts": 56896,
+        "blocked": 7705201,
+        "foreground_wait": 184543,
+        "background_wait": 12655153,
+        "refreshes": 9634,
+        "activates": 253981,
+        "active_ticks": 44773996,
+        "power_down_ticks": 4643946
+      },
+      "1x4096x14336": {
+        "cycles": 18737164,
+        "reads": 516544,
+        "writes": 256,
+        "bursts": 57216,
+        "blocked": 7780409,
+        "foreground_wait": 59538,
+        "background_wait": 12758201,
+        "refreshes": 9608,
+        "activates": 252587,
+        "active_ticks": 44651571,
+        "power_down_ticks": 4646853
+      },
+      "4096x4544x4608": {
+        "cycles": 3321925867,
+        "reads": 25325568,
+        "writes": 1163264,
+        "bursts": 2490112,
+        "blocked": 0,
+        "foreground_wait": 110522090,
+        "background_wait": 620592430,
+        "refreshes": 1703551,
+        "activates": 24500605,
+        "active_ticks": 4482101106,
+        "power_down_ticks": 227139090
+      },
+      "4096x4544x18176": {
+        "cycles": 13075248877,
+        "reads": 99895296,
+        "writes": 1163264,
+        "bursts": 9815040,
+        "blocked": 0,
+        "foreground_wait": 352794092,
+        "background_wait": 2454755365,
+        "refreshes": 6705255,
+        "activates": 97806694,
+        "active_ticks": 17460647139,
+        "power_down_ticks": 895936185
+      },
+      "4096x4672x4608": {
+        "cycles": 3415026667,
+        "reads": 25989120,
+        "writes": 1196032,
+        "bursts": 2560256,
+        "blocked": 0,
+        "foreground_wait": 113262058,
+        "background_wait": 638079342,
+        "refreshes": 1751295,
+        "activates": 25200541,
+        "active_ticks": 4607505202,
+        "power_down_ticks": 233109106
+      },
+      "4096x18176x4608": {
+        "cycles": 13248268267,
+        "reads": 99532800,
+        "writes": 4653056,
+        "bursts": 9960448,
+        "blocked": 0,
+        "foreground_wait": 406247402,
+        "background_wait": 2481681926,
+        "refreshes": 6793983,
+        "activates": 97449563,
+        "active_ticks": 17831490592,
+        "power_down_ticks": 892768411
+      },
+      "1x65024x4608": {
+        "cycles": 95846318,
+        "reads": 2633616,
+        "writes": 4064,
+        "bursts": 290576,
+        "blocked": 39597996,
+        "foreground_wait": 644241,
+        "background_wait": 64878108,
+        "refreshes": 49151,
+        "activates": 1287241,
+        "active_ticks": 228413637,
+        "power_down_ticks": 23691042
+      },
+      "1x4544x4608": {
+        "cycles": 6703132,
+        "reads": 184176,
+        "writes": 284,
+        "bursts": 20306,
+        "blocked": 2767192,
+        "foreground_wait": 49819,
+        "background_wait": 4533814,
+        "refreshes": 3437,
+        "activates": 90169,
+        "active_ticks": 15974406,
+        "power_down_ticks": 1656729
+      },
+      "1x4544x18176": {
+        "cycles": 26337315,
+        "reads": 726472,
+        "writes": 284,
+        "bursts": 80514,
+        "blocked": 10944303,
+        "foreground_wait": 66099,
+        "background_wait": 17949021,
+        "refreshes": 13506,
+        "activates": 354622,
+        "active_ticks": 62763870,
+        "power_down_ticks": 6535899
+      },
+      "1x4672x4608": {
+        "cycles": 6891934,
+        "reads": 189360,
+        "writes": 292,
+        "bursts": 20878,
+        "blocked": 2845263,
+        "foreground_wait": 51094,
+        "background_wait": 4661649,
+        "refreshes": 3534,
+        "activates": 92699,
+        "active_ticks": 16424331,
+        "power_down_ticks": 1703358
+      },
+      "1x18176x4608": {
+        "cycles": 26795598,
+        "reads": 736272,
+        "writes": 1136,
+        "bursts": 81224,
+        "blocked": 11068510,
+        "foreground_wait": 183903,
+        "background_wait": 18134998,
+        "refreshes": 13741,
+        "activates": 359976,
+        "active_ticks": 63857237,
+        "power_down_ticks": 6623190
+      },
+      "1x32768x4096": {
+        "cycles": 42936081,
+        "reads": 1179776,
+        "writes": 2048,
+        "bursts": 130048,
+        "blocked": 17611825,
+        "foreground_wait": 416095,
+        "background_wait": 28926001,
+        "refreshes": 22018,
+        "activates": 580285,
+        "active_ticks": 102325612,
+        "power_down_ticks": 10613322
+      },
+      "4096x4096x16384": {
+        "cycles": 10555084735,
+        "reads": 79691776,
+        "writes": 1048576,
+        "bursts": 7979008,
+        "blocked": 0,
+        "foreground_wait": 226086846,
+        "background_wait": 1991234304,
+        "refreshes": 5412863,
+        "activates": 76841728,
+        "active_ticks": 14005401327,
+        "power_down_ticks": 714798083
+      },
+      "4096x16384x4096": {
+        "cycles": 10684875963,
+        "reads": 79691776,
+        "writes": 4194304,
+        "bursts": 7929856,
+        "blocked": 0,
+        "foreground_wait": 349586618,
+        "background_wait": 1978408966,
+        "refreshes": 5479423,
+        "activates": 78090230,
+        "active_ticks": 14294978236,
+        "power_down_ticks": 714729544
+      },
+      "1x50272x4096": {
+        "cycles": 65868968,
+        "reads": 1809920,
+        "writes": 3142,
+        "bursts": 199517,
+        "blocked": 27019637,
+        "foreground_wait": 635942,
+        "background_wait": 44377616,
+        "refreshes": 33778,
+        "activates": 890160,
+        "active_ticks": 156979485,
+        "power_down_ticks": 16282152
+      },
+      "1x4096x16384": {
+        "cycles": 21386298,
+        "reads": 590336,
+        "writes": 256,
+        "bursts": 65408,
+        "blocked": 8871933,
+        "foreground_wait": 60476,
+        "background_wait": 14562429,
+        "refreshes": 10967,
+        "activates": 287937,
+        "active_ticks": 50963989,
+        "power_down_ticks": 5311476
+      },
+      "1x16384x4096": {
+        "cycles": 21470481,
+        "reads": 589952,
+        "writes": 1024,
+        "bursts": 65024,
+        "blocked": 8805937,
+        "foreground_wait": 210271,
+        "background_wait": 14463025,
+        "refreshes": 11010,
+        "activates": 290237,
+        "active_ticks": 51168620,
+        "power_down_ticks": 5307210
+      },
+      "4096x5120x5120": {
+        "cycles": 4147103493,
+        "reads": 31457280,
+        "writes": 1310720,
+        "bursts": 3112960,
+        "blocked": 0,
+        "foreground_wait": 120366852,
+        "background_wait": 776123526,
+        "refreshes": 2126719,
+        "activates": 29920828,
+        "active_ticks": 5557053065,
+        "power_down_ticks": 282189138
+      },
+      "4096x13824x5120": {
+        "cycles": 11197305471,
+        "reads": 84213760,
+        "writes": 3538944,
+        "bursts": 8404992,
+        "blocked": 0,
+        "foreground_wait": 326580862,
+        "background_wait": 2097331142,
+        "refreshes": 5742207,
+        "activates": 81720448,
+        "active_ticks": 14999767505,
+        "power_down_ticks": 755241545
+      },
+      "4096x5120x13824": {
+        "cycles": 11153500763,
+        "reads": 84934656,
+        "writes": 1310720,
+        "bursts": 8417280,
+        "blocked": 0,
+        "foreground_wait": 262677082,
+        "background_wait": 2100640960,
+        "refreshes": 5719743,
+        "activates": 81111840,
+        "active_ticks": 14825112969,
+        "power_down_ticks": 761758208
+      },
+      "1x32000x5120": {
+        "cycles": 52411714,
+        "reads": 1440160,
+        "writes": 2000,
+        "bursts": 159000,
+        "blocked": 21704743,
+        "foreground_wait": 302490,
+        "background_wait": 35537743,
+        "refreshes": 26877,
+        "activates": 704218,
+        "active_ticks": 124904043,
+        "power_down_ticks": 12953502
+      },
+      "1x5120x5120": {
+        "cycles": 8390464,
+        "reads": 230560,
+        "writes": 320,
+        "bursts": 25440,
+        "blocked": 3472123,
+        "foreground_wait": 53220,
+        "background_wait": 5685403,
+        "refreshes": 4302,
+        "activates": 112858,
+        "active_ticks": 19995603,
+        "power_down_ticks": 2073717
+      },
+      "1x13824x5120": {
+        "cycles": 22644964,
+        "reads": 622240,
+        "writes": 864,
+        "bursts": 68688,
+        "blocked": 9376019,
+        "foreground_wait": 133936,
+        "background_wait": 15351875,
+        "refreshes": 11612,
+        "activates": 304346,
+        "active_ticks": 53965955,
+        "power_down_ticks": 5596695
+      },
+      "1x5120x13824": {
+        "cycles": 22597885,
+        "reads": 622512,
+        "writes": 320,
+        "bursts": 68960,
+        "blocked": 9397764,
+        "foreground_wait": 65384,
+        "background_wait": 15397284,
+        "refreshes": 11588,
+        "activates": 304490,
+        "active_ticks": 53854406,
+        "power_down_ticks": 5600203
+      }
+    },
+    "mant8": {
+      "4096x4096x4096": {
+        "cycles": 4318329405,
+        "reads": 36700160,
+        "writes": 1048576,
+        "bursts": 1916928,
+        "blocked": 0,
+        "foreground_wait": 134183484,
+        "background_wait": 888635948,
+        "refreshes": 2214527,
+        "activates": 34053375,
+        "active_ticks": 4879067304,
+        "power_down_ticks": 328884432
+      },
+      "4096x11008x4096": {
+        "cycles": 11624557519,
+        "reads": 98959360,
+        "writes": 2818048,
+        "bursts": 5151744,
+        "blocked": 0,
+        "foreground_wait": 378958798,
+        "background_wait": 2385611761,
+        "refreshes": 5961311,
+        "activates": 92225899,
+        "active_ticks": 13149242184,
+        "power_down_ticks": 886791008
+      },
+      "4096x4096x11008": {
+        "cycles": 11578320423,
+        "reads": 98631680,
+        "writes": 1048576,
+        "bursts": 5160960,
+        "blocked": 0,
+        "foreground_wait": 318074406,
+        "background_wait": 2392503317,
+        "refreshes": 5937600,
+        "activates": 92181564,
+        "active_ticks": 13005124412,
+        "power_down_ticks": 883802530
+      },
+      "1x4096x4096": {
+        "cycles": 9741606,
+        "reads": 278656,
+        "writes": 256,
+        "bursts": 16256,
+        "blocked": 3301090,
+        "foreground_wait": 98499,
+        "background_wait": 6389730,
+        "refreshes": 4995,
+        "activates": 109946,
+        "active_ticks": 23174853,
+        "power_down_ticks": 2489292
+      },
+      "1x11008x4096": {
+        "cycles": 26168406,
+        "reads": 748672,
+        "writes": 688,
+        "bursts": 43688,
+        "blocked": 8867194,
+        "foreground_wait": 258555,
+        "background_wait": 17167914,
+        "refreshes": 13419,
+        "activates": 295058,
+        "active_ticks": 62252925,
+        "power_down_ticks": 6688332
+      },
+      "1x4096x11008": {
+        "cycles": 26088701,
+        "reads": 748888,
+        "writes": 256,
+        "bursts": 43904,
+        "blocked": 8962391,
+        "foreground_wait": 83005,
+        "background_wait": 17304151,
+        "refreshes": 13378,
+        "activates": 293299,
+        "active_ticks": 62048324,
+        "power_down_ticks": 6695744
+      },
+      "4096x1024x4096": {
+        "cycles": 1085136189,
+        "reads": 9437184,
+        "writes": 262144,
+        "bursts": 479232,
+        "blocked": 0,
+        "foreground_wait": 38534460,
+        "background_wait": 222250119,
+        "refreshes": 556480,
+        "activates": 8520829,
+        "active_ticks": 1234649663,
+        "power_down_ticks": 84571978
+      },
+      "4096x14336x4096": {
+        "cycles": 15132499573,
+        "reads": 128450560,
+        "writes": 3670016,
+        "bursts": 6709248,
+        "blocked": 0,
+        "foreground_wait": 487988852,
+        "background_wait": 3103066270,
+        "refreshes": 7760256,
+        "activates": 120258323,
+        "active_ticks": 17065126815,
+        "power_down_ticks": 1151040558
+      },
+      "4096x4096x14336": {
+        "cycles": 15071845579,
+        "reads": 128450560,
+        "writes": 1048576,
+        "bursts": 6717440,
+        "blocked": 0,
+        "foreground_wait": 398990538,
+        "background_wait": 3131042667,
+        "refreshes": 7729151,
+        "activates": 119498701,
+        "active_ticks": 16908847510,
+        "power_down_ticks": 1150808918
+      },
+      "1x1024x4096": {
+        "cycles": 2440806,
+        "reads": 69760,
+        "writes": 64,
+        "bursts": 4064,
+        "blocked": 827266,
+        "foreground_wait": 27363,
+        "background_wait": 1599426,
+        "refreshes": 1251,
+        "activates": 27674,
+        "active_ticks": 5806821,
+        "power_down_ticks": 623052
+      },
+      "1x14336x4096": {
+        "cycles": 34077606,
+        "reads": 974976,
+        "writes": 896,
+        "bursts": 56896,
+        "blocked": 11547170,
+        "foreground_wait": 335619,
+        "background_wait": 22357410,
+        "refreshes": 17475,
+        "activates": 384186,
+        "active_ticks": 81068293,
+        "power_down_ticks": 8710092
+      },
+      "1x4096x14336": {
+        "cycles": 34000389,
+        "reads": 975744,
+        "writes": 256,
+        "bursts": 57088,
+        "blocked": 11615074,
+        "foreground_wait": 182178,
+        "background_wait": 22461794,
+        "refreshes": 17436,
+        "activates": 382553,
+        "active_ticks": 80886239,
+        "power_down_ticks": 8723214
+      },
+      "4096x4672x4608": {
+        "cycles": 5547111711,
+        "reads": 47517696,
+        "writes": 1196032,
+        "bursts": 2466816,
+        "blocked": 0,
+        "foreground_wait": 182176286,
+        "background_wait": 1142350559,
+        "refreshes": 2844672,
+        "activates": 44403635,
+        "active_ticks": 6275601750,
+        "power_down_ticks": 425774580
+      },
+      "4096x18176x4608": {
+        "cycles": 21544536479,
+        "reads": 183287808,
+        "writes": 4653056,
+        "bursts": 9596928,
+        "blocked": 0,
+        "foreground_wait": 676130206,
+        "background_wait": 4440214605,
+        "refreshes": 11048480,
+        "activates": 172083080,
+        "active_ticks": 24304854681,
+        "power_down_ticks": 1642273122
+      },
+      "4096x4544x4608": {
+        "cycles": 5396305639,
+        "reads": 46264320,
+        "writes": 1163264,
+        "bursts": 2399232,
+        "blocked": 0,
+        "foreground_wait": 178250214,
+        "background_wait": 1110658298,
+        "refreshes": 2767336,
+        "activates": 43184167,
+        "active_ticks": 6109806631,
+        "power_down_ticks": 414564838
+      },
+      "4096x4544x18176": {
+        "cycles": 21275388797,
+        "reads": 182487040,
+        "writes": 1163264,
+        "bursts": 9451520,
+        "blocked": 0,
+        "foreground_wait": 632632956,
+        "background_wait": 4392345989,
+        "refreshes": 10910455,
+        "activates": 171506675,
+        "active_ticks": 23950811088,
+        "power_down_ticks": 1634887236
+      },
+      "1x4672x4608": {
+        "cycles": 12482380,
+        "reads": 357552,
+        "writes": 292,
+        "bursts": 20878,
+        "blocked": 4262207,
+        "foreground_wait": 82292,
+        "background_wait": 8229027,
+        "refreshes": 6401,
+        "activates": 140502,
+        "active_ticks": 29685836,
+        "power_down_ticks": 3195774
+      },
+      "1x18176x4608": {
+        "cycles": 48535689,
+        "reads": 1390608,
+        "writes": 1136,
+        "bursts": 81224,
+        "blocked": 16573280,
+        "foreground_wait": 305624,
+        "background_wait": 32005840,
+        "refreshes": 24890,
+        "activates": 545732,
+        "active_ticks": 115427318,
+        "power_down_ticks": 12429474
+      },
+      "1x4544x4608": {
+        "cycles": 12140339,
+        "reads": 347760,
+        "writes": 284,
+        "bursts": 20306,
+        "blocked": 4145124,
+        "foreground_wait": 80262,
+        "background_wait": 8003264,
+        "refreshes": 6225,
+        "activates": 136637,
+        "active_ticks": 28872503,
+        "power_down_ticks": 3108285
+      },
+      "1x4544x18176": {
+        "cycles": 47848486,
+        "reads": 1372856,
+        "writes": 284,
+        "bursts": 80372,
+        "blocked": 16369323,
+        "foreground_wait": 248108,
+        "background_wait": 31640003,
+        "refreshes": 24537,
+        "activates": 540586,
+        "active_ticks": 113812154,
+        "power_down_ticks": 12272082
+      },
+      "4096x16384x4096": {
+        "cycles": 17294285345,
+        "reads": 146800640,
+        "writes": 4194304,
+        "bursts": 7667712,
+        "blocked": 0,
+        "foreground_wait": 557701664,
+        "background_wait": 3568462958,
+        "refreshes": 8868864,
+        "activates": 137688025,
+        "active_ticks": 19610538685,
+        "power_down_ticks": 1315283926
+      },
+      "4096x4096x16384": {
+        "cycles": 17214913129,
+        "reads": 146800640,
+        "writes": 1048576,
+        "bursts": 7684096,
+        "blocked": 0,
+        "foreground_wait": 451033704,
+        "background_wait": 3576291335,
+        "refreshes": 8828160,
+        "activates": 136771057,
+        "active_ticks": 19317285906,
+        "power_down_ticks": 1315292155
+      },
+      "1x16384x4096": {
+        "cycles": 38944806,
+        "reads": 1114240,
+        "writes": 1024,
+        "bursts": 65024,
+        "blocked": 13196386,
+        "foreground_wait": 383043,
+        "background_wait": 25550946,
+        "refreshes": 19971,
+        "activates": 439034,
+        "active_ticks": 92646981,
+        "power_down_ticks": 9954252
+      },
+      "1x4096x16384": {
+        "cycles": 38851206,
+        "reads": 1115136,
+        "writes": 256,
+        "bursts": 65280,
+        "blocked": 13291645,
+        "foreground_wait": 185224,
+        "background_wait": 25694845,
+        "refreshes": 19923,
+        "activates": 438537,
+        "active_ticks": 92424526,
+        "power_down_ticks": 9969179
+      },
+      "4096x5120x5120": {
+        "cycles": 6758575356,
+        "reads": 57671680,
+        "writes": 1310720,
+        "bursts": 2990080,
+        "blocked": 0,
+        "foreground_wait": 210300155,
+        "background_wait": 1388826304,
+        "refreshes": 3465936,
+        "activates": 53213005,
+        "active_ticks": 7625809095,
+        "power_down_ticks": 516761783
+      },
+      "4096x13824x5120": {
+        "cycles": 18245572593,
+        "reads": 154992640,
+        "writes": 3538944,
+        "bursts": 8073216,
+        "blocked": 0,
+        "foreground_wait": 566783984,
+        "background_wait": 3753637074,
+        "refreshes": 9356703,
+        "activates": 144588098,
+        "active_ticks": 20594708367,
+        "power_down_ticks": 1388663393
+      },
+      "4096x5120x13824": {
+        "cycles": 18169943597,
+        "reads": 155713536,
+        "writes": 1310720,
+        "bursts": 8110080,
+        "blocked": 0,
+        "foreground_wait": 496156204,
+        "background_wait": 3767786039,
+        "refreshes": 9317919,
+        "activates": 144309682,
+        "active_ticks": 20414757773,
+        "power_down_ticks": 1395204929
+      },
+      "1x5120x5120": {
+        "cycles": 15193510,
+        "reads": 435360,
+        "writes": 320,
+        "bursts": 25440,
+        "blocked": 5190565,
+        "foreground_wait": 93984,
+        "background_wait": 10024165,
+        "refreshes": 7791,
+        "activates": 170910,
+        "active_ticks": 36133958,
+        "power_down_ticks": 3892680
+      },
+      "1x13824x5120": {
+        "cycles": 41005956,
+        "reads": 1175200,
+        "writes": 864,
+        "bursts": 68688,
+        "blocked": 14010089,
+        "foreground_wait": 243578,
+        "background_wait": 27060809,
+        "refreshes": 21028,
+        "activates": 460842,
+        "active_ticks": 97520953,
+        "power_down_ticks": 10508013
+      },
+      "1x5120x13824": {
+        "cycles": 41022085,
+        "reads": 1176336,
+        "writes": 320,
+        "bursts": 68800,
+        "blocked": 14029858,
+        "foreground_wait": 227794,
+        "background_wait": 27101858,
+        "refreshes": 21036,
+        "activates": 462779,
+        "active_ticks": 97572600,
+        "power_down_ticks": 10516134
+      }
+    },
+    "mant": {
+      "4096x4096x4096": {
+        "cycles": 2664729405,
+        "reads": 19922944,
+        "writes": 1048576,
+        "bursts": 1982464,
+        "blocked": 0,
+        "foreground_wait": 80907068,
+        "background_wait": 494902022,
+        "refreshes": 1366527,
+        "activates": 19138816,
+        "active_ticks": 3558742977,
+        "power_down_ticks": 178700800
+      },
+      "4096x11008x4096": {
+        "cycles": 7177746805,
+        "reads": 53870592,
+        "writes": 2818048,
+        "bursts": 5327872,
+        "blocked": 0,
+        "foreground_wait": 233058676,
+        "background_wait": 1329892294,
+        "refreshes": 3680895,
+        "activates": 52103582,
+        "active_ticks": 9611746414,
+        "power_down_ticks": 483213385
+      },
+      "4096x4096x11008": {
+        "cycles": 7102211935,
+        "reads": 53542912,
+        "writes": 1048576,
+        "bursts": 5357568,
+        "blocked": 0,
+        "foreground_wait": 163827550,
+        "background_wait": 1339702942,
+        "refreshes": 3642159,
+        "activates": 51944591,
+        "active_ticks": 9455720053,
+        "power_down_ticks": 480270677
+      },
+      "1x32000x4096": {
+        "cycles": 41929881,
+        "reads": 1152128,
+        "writes": 2000,
+        "bursts": 127000,
+        "blocked": 17199049,
+        "foreground_wait": 406447,
+        "background_wait": 28248049,
+        "refreshes": 21502,
+        "activates": 566689,
+        "active_ticks": 99927628,
+        "power_down_ticks": 10364598
+      },
+      "1x4096x4096": {
+        "cycles": 5371281,
+        "reads": 147584,
+        "writes": 256,
+        "bursts": 16256,
+        "blocked": 2201521,
+        "foreground_wait": 55903,
+        "background_wait": 3615793,
+        "refreshes": 2754,
+        "activates": 72701,
+        "active_ticks": 12800876,
+        "power_down_ticks": 1327626
+      },
+      "1x11008x4096": {
+        "cycles": 14427081,
+        "reads": 396416,
+        "writes": 688,
+        "bursts": 43688,
+        "blocked": 5916505,
+        "foreground_wait": 142735,
+        "background_wait": 9717361,
+        "refreshes": 7398,
+        "activates": 195065,
+        "active_ticks": 34382732,
+        "power_down_ticks": 3566142
+      },
+      "1x4096x11008": {
+        "cycles": 14404839,
+        "reads": 396632,
+        "writes": 256,
+        "bursts": 43904,
+        "blocked": 5986146,
+        "foreground_wait": 51068,
+        "background_wait": 9805794,
+        "refreshes": 7387,
+        "activates": 194176,
+        "active_ticks": 34329143,
+        "power_down_ticks": 3567879
+      },
+      "4096x1024x4096": {
+        "cycles": 671174251,
+        "reads": 5242880,
+        "writes": 262144,
+        "bursts": 495616,
+        "blocked": 0,
+        "foreground_wait": 24686186,
+        "background_wait": 123851782,
+        "refreshes": 344191,
+        "activates": 4780032,
+        "active_ticks": 903094369,
+        "power_down_ticks": 47058432
+      },
+      "4096x14336x4096": {
+        "cycles": 9345024373,
+        "reads": 69730304,
+        "writes": 3670016,
+        "bursts": 6938624,
+        "blocked": 0,
+        "foreground_wait": 301646196,
+        "background_wait": 1730631028,
+        "refreshes": 4792320,
+        "activates": 68110848,
+        "active_ticks": 12494937037,
+        "power_down_ticks": 625426304
+      },
+      "4096x4096x14336": {
+        "cycles": 9239692397,
+        "reads": 69730304,
+        "writes": 1048576,
+        "bursts": 6979584,
+        "blocked": 0,
+        "foreground_wait": 201557100,
+        "background_wait": 1740911366,
+        "refreshes": 4738303,
+        "activates": 67141888,
+        "active_ticks": 12257240631,
+        "power_down_ticks": 625436160
+      },
+      "1x128256x4096": {
+        "cycles": 168040281,
+        "reads": 4617344,
+        "writes": 8016,
+        "bursts": 509016,
+        "blocked": 68933641,
+        "foreground_wait": 1615663,
+        "background_wait": 113218033,
+        "refreshes": 86174,
+        "activates": 2270721,
+        "active_ticks": 400474956,
+        "power_down_ticks": 41538006
+      },
+      "1x1024x4096": {
+        "cycles": 1346481,
+        "reads": 36992,
+        "writes": 64,
+        "bursts": 4064,
+        "blocked": 550417,
+        "foreground_wait": 17311,
+        "background_wait": 903985,
+        "refreshes": 690,
+        "activates": 18317,
+        "active_ticks": 3208940,
+        "power_down_ticks": 332730
+      },
+      "1x14336x4096": {
+        "cycles": 18787281,
+        "reads": 516224,
+        "writes": 896,
+        "bursts": 56896,
+        "blocked": 7705201,
+        "foreground_wait": 184543,
+        "background_wait": 12655153,
+        "refreshes": 9634,
+        "activates": 253981,
+        "active_ticks": 44773996,
+        "power_down_ticks": 4643946
+      },
+      "1x4096x14336": {
+        "cycles": 18737164,
+        "reads": 516544,
+        "writes": 256,
+        "bursts": 57216,
+        "blocked": 7780409,
+        "foreground_wait": 59538,
+        "background_wait": 12758201,
+        "refreshes": 9608,
+        "activates": 252587,
+        "active_ticks": 44651571,
+        "power_down_ticks": 4646853
+      },
+      "4096x4544x4608": {
+        "cycles": 3321925867,
+        "reads": 25325568,
+        "writes": 1163264,
+        "bursts": 2490112,
+        "blocked": 0,
+        "foreground_wait": 110522090,
+        "background_wait": 620592430,
+        "refreshes": 1703551,
+        "activates": 24500605,
+        "active_ticks": 4482101106,
+        "power_down_ticks": 227139090
+      },
+      "4096x4544x18176": {
+        "cycles": 13075248877,
+        "reads": 99895296,
+        "writes": 1163264,
+        "bursts": 9815040,
+        "blocked": 0,
+        "foreground_wait": 352794092,
+        "background_wait": 2454755365,
+        "refreshes": 6705255,
+        "activates": 97806694,
+        "active_ticks": 17460647139,
+        "power_down_ticks": 895936185
+      },
+      "4096x4672x4608": {
+        "cycles": 3415026667,
+        "reads": 25989120,
+        "writes": 1196032,
+        "bursts": 2560256,
+        "blocked": 0,
+        "foreground_wait": 113262058,
+        "background_wait": 638079342,
+        "refreshes": 1751295,
+        "activates": 25200541,
+        "active_ticks": 4607505202,
+        "power_down_ticks": 233109106
+      },
+      "4096x18176x4608": {
+        "cycles": 13248268267,
+        "reads": 99532800,
+        "writes": 4653056,
+        "bursts": 9960448,
+        "blocked": 0,
+        "foreground_wait": 406247402,
+        "background_wait": 2481681926,
+        "refreshes": 6793983,
+        "activates": 97449563,
+        "active_ticks": 17831490592,
+        "power_down_ticks": 892768411
+      },
+      "1x65024x4608": {
+        "cycles": 95846318,
+        "reads": 2633616,
+        "writes": 4064,
+        "bursts": 290576,
+        "blocked": 39597996,
+        "foreground_wait": 644241,
+        "background_wait": 64878108,
+        "refreshes": 49151,
+        "activates": 1287241,
+        "active_ticks": 228413637,
+        "power_down_ticks": 23691042
+      },
+      "1x4544x4608": {
+        "cycles": 6703132,
+        "reads": 184176,
+        "writes": 284,
+        "bursts": 20306,
+        "blocked": 2767192,
+        "foreground_wait": 49819,
+        "background_wait": 4533814,
+        "refreshes": 3437,
+        "activates": 90169,
+        "active_ticks": 15974406,
+        "power_down_ticks": 1656729
+      },
+      "1x4544x18176": {
+        "cycles": 26337315,
+        "reads": 726472,
+        "writes": 284,
+        "bursts": 80514,
+        "blocked": 10944303,
+        "foreground_wait": 66099,
+        "background_wait": 17949021,
+        "refreshes": 13506,
+        "activates": 354622,
+        "active_ticks": 62763870,
+        "power_down_ticks": 6535899
+      },
+      "1x4672x4608": {
+        "cycles": 6891934,
+        "reads": 189360,
+        "writes": 292,
+        "bursts": 20878,
+        "blocked": 2845263,
+        "foreground_wait": 51094,
+        "background_wait": 4661649,
+        "refreshes": 3534,
+        "activates": 92699,
+        "active_ticks": 16424331,
+        "power_down_ticks": 1703358
+      },
+      "1x18176x4608": {
+        "cycles": 26795598,
+        "reads": 736272,
+        "writes": 1136,
+        "bursts": 81224,
+        "blocked": 11068510,
+        "foreground_wait": 183903,
+        "background_wait": 18134998,
+        "refreshes": 13741,
+        "activates": 359976,
+        "active_ticks": 63857237,
+        "power_down_ticks": 6623190
+      },
+      "1x32768x4096": {
+        "cycles": 42936081,
+        "reads": 1179776,
+        "writes": 2048,
+        "bursts": 130048,
+        "blocked": 17611825,
+        "foreground_wait": 416095,
+        "background_wait": 28926001,
+        "refreshes": 22018,
+        "activates": 580285,
+        "active_ticks": 102325612,
+        "power_down_ticks": 10613322
+      },
+      "4096x4096x16384": {
+        "cycles": 10555084735,
+        "reads": 79691776,
+        "writes": 1048576,
+        "bursts": 7979008,
+        "blocked": 0,
+        "foreground_wait": 226086846,
+        "background_wait": 1991234304,
+        "refreshes": 5412863,
+        "activates": 76841728,
+        "active_ticks": 14005401327,
+        "power_down_ticks": 714798083
+      },
+      "4096x16384x4096": {
+        "cycles": 10684875963,
+        "reads": 79691776,
+        "writes": 4194304,
+        "bursts": 7929856,
+        "blocked": 0,
+        "foreground_wait": 349586618,
+        "background_wait": 1978408966,
+        "refreshes": 5479423,
+        "activates": 78090230,
+        "active_ticks": 14294978236,
+        "power_down_ticks": 714729544
+      },
+      "1x50272x4096": {
+        "cycles": 65868968,
+        "reads": 1809920,
+        "writes": 3142,
+        "bursts": 199517,
+        "blocked": 27019637,
+        "foreground_wait": 635942,
+        "background_wait": 44377616,
+        "refreshes": 33778,
+        "activates": 890160,
+        "active_ticks": 156979485,
+        "power_down_ticks": 16282152
+      },
+      "1x4096x16384": {
+        "cycles": 21386298,
+        "reads": 590336,
+        "writes": 256,
+        "bursts": 65408,
+        "blocked": 8871933,
+        "foreground_wait": 60476,
+        "background_wait": 14562429,
+        "refreshes": 10967,
+        "activates": 287937,
+        "active_ticks": 50963989,
+        "power_down_ticks": 5311476
+      },
+      "1x16384x4096": {
+        "cycles": 21470481,
+        "reads": 589952,
+        "writes": 1024,
+        "bursts": 65024,
+        "blocked": 8805937,
+        "foreground_wait": 210271,
+        "background_wait": 14463025,
+        "refreshes": 11010,
+        "activates": 290237,
+        "active_ticks": 51168620,
+        "power_down_ticks": 5307210
+      },
+      "4096x5120x5120": {
+        "cycles": 4147103493,
+        "reads": 31457280,
+        "writes": 1310720,
+        "bursts": 3112960,
+        "blocked": 0,
+        "foreground_wait": 120366852,
+        "background_wait": 776123526,
+        "refreshes": 2126719,
+        "activates": 29920828,
+        "active_ticks": 5557053065,
+        "power_down_ticks": 282189138
+      },
+      "4096x13824x5120": {
+        "cycles": 11197305471,
+        "reads": 84213760,
+        "writes": 3538944,
+        "bursts": 8404992,
+        "blocked": 0,
+        "foreground_wait": 326580862,
+        "background_wait": 2097331142,
+        "refreshes": 5742207,
+        "activates": 81720448,
+        "active_ticks": 14999767505,
+        "power_down_ticks": 755241545
+      },
+      "4096x5120x13824": {
+        "cycles": 11153500763,
+        "reads": 84934656,
+        "writes": 1310720,
+        "bursts": 8417280,
+        "blocked": 0,
+        "foreground_wait": 262677082,
+        "background_wait": 2100640960,
+        "refreshes": 5719743,
+        "activates": 81111840,
+        "active_ticks": 14825112969,
+        "power_down_ticks": 761758208
+      },
+      "1x32000x5120": {
+        "cycles": 52411714,
+        "reads": 1440160,
+        "writes": 2000,
+        "bursts": 159000,
+        "blocked": 21704743,
+        "foreground_wait": 302490,
+        "background_wait": 35537743,
+        "refreshes": 26877,
+        "activates": 704218,
+        "active_ticks": 124904043,
+        "power_down_ticks": 12953502
+      },
+      "1x5120x5120": {
+        "cycles": 8390464,
+        "reads": 230560,
+        "writes": 320,
+        "bursts": 25440,
+        "blocked": 3472123,
+        "foreground_wait": 53220,
+        "background_wait": 5685403,
+        "refreshes": 4302,
+        "activates": 112858,
+        "active_ticks": 19995603,
+        "power_down_ticks": 2073717
+      },
+      "1x13824x5120": {
+        "cycles": 22644964,
+        "reads": 622240,
+        "writes": 864,
+        "bursts": 68688,
+        "blocked": 9376019,
+        "foreground_wait": 133936,
+        "background_wait": 15351875,
+        "refreshes": 11612,
+        "activates": 304346,
+        "active_ticks": 53965955,
+        "power_down_ticks": 5596695
+      },
+      "1x5120x13824": {
+        "cycles": 22597885,
+        "reads": 622512,
+        "writes": 320,
+        "bursts": 68960,
+        "blocked": 9397764,
+        "foreground_wait": 65384,
+        "background_wait": 15397284,
+        "refreshes": 11588,
+        "activates": 304490,
+        "active_ticks": 53854406,
+        "power_down_ticks": 5600203
+      }
+    },
+    "micro8": {
+      "4096x4096x4096": {
+        "cycles": 4211251135,
+        "reads": 36700160,
+        "writes": 1048576,
+        "bursts": 4014080,
+        "blocked": 0,
+        "foreground_wait": 94279614,
+        "background_wait": 933859405,
+        "refreshes": 2159615,
+        "activates": 35887360,
+        "active_ticks": 6673514136,
+        "power_down_ticks": 329089035
+      },
+      "4096x11008x4096": {
+        "cycles": 11343009415,
+        "reads": 98959360,
+        "writes": 2818048,
+        "bursts": 10787840,
+        "blocked": 0,
+        "foreground_wait": 277962374,
+        "background_wait": 2524353728,
+        "refreshes": 5816927,
+        "activates": 97190720,
+        "active_ticks": 17972363811,
+        "power_down_ticks": 887094503
+      },
+      "4096x4096x11008": {
+        "cycles": 11296396793,
+        "reads": 98631680,
+        "writes": 1048576,
+        "bursts": 10797056,
+        "blocked": 0,
+        "foreground_wait": 216681976,
+        "background_wait": 2524634622,
+        "refreshes": 5793023,
+        "activates": 97049969,
+        "active_ticks": 17813093591,
+        "power_down_ticks": 885147831
+      },
+      "1x4096x4096": {
+        "cycles": 9879507,
+        "reads": 278656,
+        "writes": 256,
+        "bursts": 32640,
+        "blocked": 4026452,
+        "foreground_wait": 51966,
+        "background_wait": 6505428,
+        "refreshes": 5066,
+        "activates": 110255,
+        "active_ticks": 23547530,
+        "power_down_ticks": 2500907
+      },
+      "1x11008x4096": {
+        "cycles": 26540307,
+        "reads": 748672,
+        "writes": 688,
+        "bursts": 87720,
+        "blocked": 10817822,
+        "foreground_wait": 133140,
+        "background_wait": 17480070,
+        "refreshes": 13610,
+        "activates": 295943,
+        "active_ticks": 63258122,
+        "power_down_ticks": 6719135
+      },
+      "1x4096x11008": {
+        "cycles": 26513938,
+        "reads": 748888,
+        "writes": 256,
+        "bursts": 87936,
+        "blocked": 10868367,
+        "foreground_wait": 56010,
+        "background_wait": 17549839,
+        "refreshes": 13596,
+        "activates": 296191,
+        "active_ticks": 63195149,
+        "power_down_ticks": 6720435
+      },
+      "4096x1024x4096": {
+        "cycles": 1058803051,
+        "reads": 9437184,
+        "writes": 262144,
+        "bursts": 1003520,
+        "blocked": 0,
+        "foreground_wait": 29011306,
+        "background_wait": 233362658,
+        "refreshes": 542975,
+        "activates": 8975616,
+        "active_ticks": 1683741308,
+        "power_down_ticks": 84632318
+      },
+      "4096x14336x4096": {
+        "cycles": 14767333903,
+        "reads": 128450560,
+        "writes": 3670016,
+        "bursts": 14049280,
+        "blocked": 0,
+        "foreground_wait": 357933582,
+        "background_wait": 3288669458,
+        "refreshes": 7572991,
+        "activates": 126828804,
+        "active_ticks": 23377216182,
+        "power_down_ticks": 1151334570
+      },
+      "4096x4096x14336": {
+        "cycles": 14708926291,
+        "reads": 128450560,
+        "writes": 1048576,
+        "bursts": 14057472,
+        "blocked": 0,
+        "foreground_wait": 271181650,
+        "background_wait": 3286778744,
+        "refreshes": 7543039,
+        "activates": 125880065,
+        "active_ticks": 23126589382,
+        "power_down_ticks": 1151337543
+      },
+      "1x1024x4096": {
+        "cycles": 2474739,
+        "reads": 69760,
+        "writes": 64,
+        "bursts": 8160,
+        "blocked": 1007963,
+        "foreground_wait": 16023,
+        "background_wait": 1627707,
+        "refreshes": 1269,
+        "activates": 27724,
+        "active_ticks": 5898439,
+        "power_down_ticks": 626133
+      },
+      "1x14336x4096": {
+        "cycles": 34562252,
+        "reads": 974976,
+        "writes": 896,
+        "bursts": 114240,
+        "blocked": 14087772,
+        "foreground_wait": 172271,
+        "background_wait": 22764188,
+        "refreshes": 17724,
+        "activates": 385346,
+        "active_ticks": 82378214,
+        "power_down_ticks": 8750122
+      },
+      "1x4096x14336": {
+        "cycles": 34593208,
+        "reads": 975744,
+        "writes": 256,
+        "bursts": 114432,
+        "blocked": 14163414,
+        "foreground_wait": 120801,
+        "background_wait": 22856918,
+        "refreshes": 17740,
+        "activates": 387259,
+        "active_ticks": 82450552,
+        "power_down_ticks": 8757220
+      },
+      "4096x4672x4608": {
+        "cycles": 5413807391,
+        "reads": 47517696,
+        "writes": 1196032,
+        "bursts": 5157888,
+        "blocked": 0,
+        "foreground_wait": 135096862,
+        "background_wait": 1206204896,
+        "refreshes": 2776311,
+        "activates": 46742944,
+        "active_ticks": 8586245201,
+        "power_down_ticks": 425992067
+      },
+      "4096x18176x4608": {
+        "cycles": 21026304505,
+        "reads": 183287808,
+        "writes": 4653056,
+        "bursts": 20066304,
+        "blocked": 0,
+        "foreground_wait": 493250040,
+        "background_wait": 4694059801,
+        "refreshes": 10782720,
+        "activates": 181209698,
+        "active_ticks": 33322139486,
+        "power_down_ticks": 1643096117
+      },
+      "4096x4544x4608": {
+        "cycles": 5266293791,
+        "reads": 46264320,
+        "writes": 1163264,
+        "bursts": 5016576,
+        "blocked": 0,
+        "foreground_wait": 132103966,
+        "background_wait": 1173437016,
+        "refreshes": 2700663,
+        "activates": 45450712,
+        "active_ticks": 8354664089,
+        "power_down_ticks": 414753707
+      },
+      "4096x4544x18176": {
+        "cycles": 20764846463,
+        "reads": 182487040,
+        "writes": 1163264,
+        "bursts": 19775488,
+        "blocked": 0,
+        "foreground_wait": 452893822,
+        "background_wait": 4632665419,
+        "refreshes": 10648639,
+        "activates": 180425362,
+        "active_ticks": 32771257358,
+        "power_down_ticks": 1637489938
+      },
+      "1x4672x4608": {
+        "cycles": 12676482,
+        "reads": 357552,
+        "writes": 292,
+        "bursts": 41902,
+        "blocked": 5184009,
+        "foreground_wait": 48672,
+        "background_wait": 8366663,
+        "refreshes": 6500,
+        "activates": 141760,
+        "active_ticks": 30214334,
+        "power_down_ticks": 3209254
+      },
+      "1x18176x4608": {
+        "cycles": 49295532,
+        "reads": 1390608,
+        "writes": 1136,
+        "bursts": 163016,
+        "blocked": 20161740,
+        "foreground_wait": 176431,
+        "background_wait": 32543572,
+        "refreshes": 25279,
+        "activates": 550780,
+        "active_ticks": 117495750,
+        "power_down_ticks": 12481429
+      },
+      "1x4544x4608": {
+        "cycles": 12329269,
+        "reads": 347760,
+        "writes": 284,
+        "bursts": 40754,
+        "blocked": 5041947,
+        "foreground_wait": 47441,
+        "background_wait": 8137405,
+        "refreshes": 6322,
+        "activates": 137874,
+        "active_ticks": 29386751,
+        "power_down_ticks": 3121354
+      },
+      "1x4544x18176": {
+        "cycles": 48662864,
+        "reads": 1372856,
+        "writes": 284,
+        "bursts": 161028,
+        "blocked": 19931357,
+        "foreground_wait": 165508,
+        "background_wait": 32165793,
+        "refreshes": 24955,
+        "activates": 546118,
+        "active_ticks": 115986469,
+        "power_down_ticks": 12320313
+      },
+      "4096x16384x4096": {
+        "cycles": 16878950051,
+        "reads": 146800640,
+        "writes": 4194304,
+        "bursts": 16056320,
+        "blocked": 0,
+        "foreground_wait": 411063970,
+        "background_wait": 3756800661,
+        "refreshes": 8655871,
+        "activates": 145200127,
+        "active_ticks": 26735369149,
+        "power_down_ticks": 1316029473
+      },
+      "4096x4096x16384": {
+        "cycles": 16798579135,
+        "reads": 146800640,
+        "writes": 1048576,
+        "bursts": 16072704,
+        "blocked": 0,
+        "foreground_wait": 303397310,
+        "background_wait": 3756896289,
+        "refreshes": 8614655,
+        "activates": 143951615,
+        "active_ticks": 26434868941,
+        "power_down_ticks": 1315908902
+      },
+      "1x16384x4096": {
+        "cycles": 39498619,
+        "reads": 1114240,
+        "writes": 1024,
+        "bursts": 130560,
+        "blocked": 16099932,
+        "foreground_wait": 196254,
+        "background_wait": 26015836,
+        "refreshes": 20255,
+        "activates": 440364,
+        "active_ticks": 94143927,
+        "power_down_ticks": 9999969
+      },
+      "1x4096x16384": {
+        "cycles": 39511514,
+        "reads": 1115136,
+        "writes": 256,
+        "bursts": 130816,
+        "blocked": 16176486,
+        "foreground_wait": 125427,
+        "background_wait": 26115174,
+        "refreshes": 20262,
+        "activates": 442614,
+        "active_ticks": 94173990,
+        "power_down_ticks": 10008639
+      },
+      "4096x5120x5120": {
+        "cycles": 6594431833,
+        "reads": 57671680,
+        "writes": 1310720,
+        "bursts": 6266880,
+        "blocked": 0,
+        "foreground_wait": 151137112,
+        "background_wait": 1464466844,
+        "refreshes": 3381759,
+        "activates": 56143747,
+        "active_ticks": 10407464505,
+        "power_down_ticks": 517031631
+      },
+      "4096x13824x5120": {
+        "cycles": 17803592629,
+        "reads": 154992640,
+        "writes": 3538944,
+        "bursts": 16920576,
+        "blocked": 0,
+        "foreground_wait": 408206260,
+        "background_wait": 3958776007,
+        "refreshes": 9130047,
+        "activates": 152488832,
+        "active_ticks": 28099071947,
+        "power_down_ticks": 1389435900
+      },
+      "4096x5120x13824": {
+        "cycles": 17735764319,
+        "reads": 155713536,
+        "writes": 1310720,
+        "bursts": 16957440,
+        "blocked": 0,
+        "foreground_wait": 345424222,
+        "background_wait": 3966316784,
+        "refreshes": 9095263,
+        "activates": 151932638,
+        "active_ticks": 27948161859,
+        "power_down_ticks": 1395663285
+      },
+      "1x5120x5120": {
+        "cycles": 15436652,
+        "reads": 435360,
+        "writes": 320,
+        "bursts": 51040,
+        "blocked": 6314328,
+        "foreground_wait": 58483,
+        "background_wait": 10191288,
+        "refreshes": 7916,
+        "activates": 172434,
+        "active_ticks": 36792934,
+        "power_down_ticks": 3906765
+      },
+      "1x13824x5120": {
+        "cycles": 41664784,
+        "reads": 1175200,
+        "writes": 864,
+        "bursts": 137808,
+        "blocked": 17044674,
+        "foreground_wait": 149101,
+        "background_wait": 27512466,
+        "refreshes": 21366,
+        "activates": 465123,
+        "active_ticks": 99307219,
+        "power_down_ticks": 10545715
+      },
+      "1x5120x13824": {
+        "cycles": 41711114,
+        "reads": 1176336,
+        "writes": 320,
+        "bursts": 137920,
+        "blocked": 17075253,
+        "foreground_wait": 154980,
+        "background_wait": 27553013,
+        "refreshes": 21390,
+        "activates": 467508,
+        "active_ticks": 99416527,
+        "power_down_ticks": 10557725
+      }
+    },
+    "micro": {
+      "4096x4096x4096": {
+        "cycles": 2815986691,
+        "reads": 19922954,
+        "writes": 1048576,
+        "bursts": 1982464,
+        "blocked": 0,
+        "foreground_wait": 79072238,
+        "background_wait": 494461460,
+        "refreshes": 1444095,
+        "activates": 19127559,
+        "active_ticks": 3579066473,
+        "power_down_ticks": 178654590
+      },
+      "4096x11008x4096": {
+        "cycles": 7583222733,
+        "reads": 53870602,
+        "writes": 2818048,
+        "bursts": 5327872,
+        "blocked": 0,
+        "foreground_wait": 227099576,
+        "background_wait": 1329655396,
+        "refreshes": 3888832,
+        "activates": 52062026,
+        "active_ticks": 9659178338,
+        "power_down_ticks": 483071669
+      },
+      "4096x4096x11008": {
+        "cycles": 7516079935,
+        "reads": 53542922,
+        "writes": 1048576,
+        "bursts": 5357568,
+        "blocked": 0,
+        "foreground_wait": 166260522,
+        "background_wait": 1337667967,
+        "refreshes": 3854399,
+        "activates": 51963754,
+        "active_ticks": 9502187582,
+        "power_down_ticks": 480200925
+      },
+      "1x32000x4096": {
+        "cycles": 41930536,
+        "reads": 1152138,
+        "writes": 2000,
+        "bursts": 127000,
+        "blocked": 7869001,
+        "foreground_wait": 393130,
+        "background_wait": 28189001,
+        "refreshes": 21502,
+        "activates": 563208,
+        "active_ticks": 99921234,
+        "power_down_ticks": 10362447
+      },
+      "1x4096x4096": {
+        "cycles": 5371936,
+        "reads": 147594,
+        "writes": 256,
+        "bursts": 16256,
+        "blocked": 1007887,
+        "foreground_wait": 54140,
+        "background_wait": 3608847,
+        "refreshes": 2754,
+        "activates": 72272,
+        "active_ticks": 12801458,
+        "power_down_ticks": 1327437
+      },
+      "1x11008x4096": {
+        "cycles": 14427736,
+        "reads": 396426,
+        "writes": 688,
+        "bursts": 43688,
+        "blocked": 2707429,
+        "foreground_wait": 138110,
+        "background_wait": 9697509,
+        "refreshes": 7398,
+        "activates": 193880,
+        "active_ticks": 34381586,
+        "power_down_ticks": 3565467
+      },
+      "1x4096x11008": {
+        "cycles": 14416604,
+        "reads": 396642,
+        "writes": 256,
+        "bursts": 43904,
+        "blocked": 2783318,
+        "foreground_wait": 51305,
+        "background_wait": 9807958,
+        "refreshes": 7393,
+        "activates": 194264,
+        "active_ticks": 34352171,
+        "power_down_ticks": 3568023
+      },
+      "4096x1024x4096": {
+        "cycles": 709362271,
+        "reads": 5242890,
+        "writes": 262144,
+        "bursts": 495616,
+        "blocked": 0,
+        "foreground_wait": 24601162,
+        "background_wait": 123364221,
+        "refreshes": 363775,
+        "activates": 4783749,
+        "active_ticks": 909373026,
+        "power_down_ticks": 47012589
+      },
+      "4096x14336x4096": {
+        "cycles": 9870931915,
+        "reads": 69730314,
+        "writes": 3670016,
+        "bursts": 6938624,
+        "blocked": 0,
+        "foreground_wait": 291731382,
+        "background_wait": 1731707480,
+        "refreshes": 5062016,
+        "activates": 68070923,
+        "active_ticks": 12562898764,
+        "power_down_ticks": 625261531
+      },
+      "4096x4096x14336": {
+        "cycles": 9773338153,
+        "reads": 69730314,
+        "writes": 1048576,
+        "bursts": 6979584,
+        "blocked": 0,
+        "foreground_wait": 199380500,
+        "background_wait": 1741086571,
+        "refreshes": 5011968,
+        "activates": 67143179,
+        "active_ticks": 12337849176,
+        "power_down_ticks": 624968030
+      },
+      "1x128256x4096": {
+        "cycles": 168040936,
+        "reads": 4617354,
+        "writes": 8016,
+        "bursts": 509016,
+        "blocked": 31536697,
+        "foreground_wait": 1562490,
+        "background_wait": 112979257,
+        "refreshes": 86174,
+        "activates": 2256712,
+        "active_ticks": 400444498,
+        "power_down_ticks": 41529087
+      },
+      "1x1024x4096": {
+        "cycles": 1347136,
+        "reads": 37002,
+        "writes": 64,
+        "bursts": 4064,
+        "blocked": 252535,
+        "foreground_wait": 16820,
+        "background_wait": 902775,
+        "refreshes": 690,
+        "activates": 18224,
+        "active_ticks": 3210290,
+        "power_down_ticks": 332757
+      },
+      "1x14336x4096": {
+        "cycles": 18787936,
+        "reads": 516234,
+        "writes": 896,
+        "bursts": 56896,
+        "blocked": 3525727,
+        "foreground_wait": 178540,
+        "background_wait": 12629087,
+        "refreshes": 9634,
+        "activates": 252432,
+        "active_ticks": 44772018,
+        "power_down_ticks": 4643037
+      },
+      "1x4096x14336": {
+        "cycles": 18758687,
+        "reads": 516554,
+        "writes": 256,
+        "bursts": 57216,
+        "blocked": 3619212,
+        "foreground_wait": 56126,
+        "background_wait": 12773772,
+        "refreshes": 9619,
+        "activates": 252675,
+        "active_ticks": 44699622,
+        "power_down_ticks": 4646709
+      },
+      "4096x4544x4608": {
+        "cycles": 3509189265,
+        "reads": 25325578,
+        "writes": 1163264,
+        "bursts": 2490112,
+        "blocked": 0,
+        "foreground_wait": 106719356,
+        "background_wait": 621406267,
+        "refreshes": 1799584,
+        "activates": 24503123,
+        "active_ticks": 4508444750,
+        "power_down_ticks": 227121195
+      },
+      "4096x4544x18176": {
+        "cycles": 13831770521,
+        "reads": 99895306,
+        "writes": 1163264,
+        "bursts": 9815040,
+        "blocked": 0,
+        "foreground_wait": 355666052,
+        "background_wait": 2449743003,
+        "refreshes": 7093215,
+        "activates": 97823968,
+        "active_ticks": 17543106208,
+        "power_down_ticks": 895835168
+      },
+      "4096x4672x4608": {
+        "cycles": 3607001515,
+        "reads": 25989130,
+        "writes": 1196032,
+        "bursts": 2560256,
+        "blocked": 0,
+        "foreground_wait": 108788630,
+        "background_wait": 639053734,
+        "refreshes": 1849744,
+        "activates": 25202723,
+        "active_ticks": 4629853428,
+        "power_down_ticks": 233043084
+      },
+      "4096x18176x4608": {
+        "cycles": 13999690343,
+        "reads": 99532810,
+        "writes": 4653056,
+        "bursts": 9960448,
+        "blocked": 0,
+        "foreground_wait": 393405010,
+        "background_wait": 2485424025,
+        "refreshes": 7179328,
+        "activates": 97442507,
+        "active_ticks": 17939568174,
+        "power_down_ticks": 892524378
+      },
+      "1x65024x4608": {
+        "cycles": 95846390,
+        "reads": 2633626,
+        "writes": 4064,
+        "bursts": 290576,
+        "blocked": 18235237,
+        "foreground_wait": 646668,
+        "background_wait": 64727397,
+        "refreshes": 49151,
+        "activates": 1281782,
+        "active_ticks": 228355930,
+        "power_down_ticks": 23698008
+      },
+      "1x4544x4608": {
+        "cycles": 6703509,
+        "reads": 184186,
+        "writes": 284,
+        "bursts": 20306,
+        "blocked": 1274778,
+        "foreground_wait": 49886,
+        "background_wait": 4523738,
+        "refreshes": 3437,
+        "activates": 89790,
+        "active_ticks": 15971373,
+        "power_down_ticks": 1657296
+      },
+      "1x4544x18176": {
+        "cycles": 26371487,
+        "reads": 726482,
+        "writes": 284,
+        "bursts": 80514,
+        "blocked": 5093189,
+        "foreground_wait": 63477,
+        "background_wait": 17975429,
+        "refreshes": 13523,
+        "activates": 355088,
+        "active_ticks": 62840518,
+        "power_down_ticks": 6535449
+      },
+      "1x4672x4608": {
+        "cycles": 6892321,
+        "reads": 189370,
+        "writes": 292,
+        "bursts": 20878,
+        "blocked": 1310808,
+        "foreground_wait": 51164,
+        "background_wait": 4651288,
+        "refreshes": 3534,
+        "activates": 92319,
+        "active_ticks": 16421165,
+        "power_down_ticks": 1703943
+      },
+      "1x18176x4608": {
+        "cycles": 26796004,
+        "reads": 736282,
+        "writes": 1136,
+        "bursts": 81224,
+        "blocked": 5097526,
+        "foreground_wait": 184457,
+        "background_wait": 18093366,
+        "refreshes": 13741,
+        "activates": 358465,
+        "active_ticks": 63842045,
+        "power_down_ticks": 6625206
+      },
+      "1x32768x4096": {
+        "cycles": 42936736,
+        "reads": 1179786,
+        "writes": 2048,
+        "bursts": 130048,
+        "blocked": 8057839,
+        "foreground_wait": 402460,
+        "background_wait": 28865519,
+        "refreshes": 22018,
+        "activates": 576720,
+        "active_ticks": 102319026,
+        "power_down_ticks": 10611117
+      },
+      "4096x4096x16384": {
+        "cycles": 11165606335,
+        "reads": 79691786,
+        "writes": 1048576,
+        "bursts": 7979008,
+        "blocked": 0,
+        "foreground_wait": 224240042,
+        "background_wait": 1994197672,
+        "refreshes": 5725951,
+        "activates": 76828936,
+        "active_ticks": 14084521616,
+        "power_down_ticks": 714436146
+      },
+      "4096x16384x4096": {
+        "cycles": 11285914369,
+        "reads": 79691786,
+        "writes": 4194304,
+        "bursts": 7929856,
+        "blocked": 0,
+        "foreground_wait": 338256620,
+        "background_wait": 1978960305,
+        "refreshes": 5787648,
+        "activates": 78065675,
+        "active_ticks": 14367306921,
+        "power_down_ticks": 714604653
+      },
+      "1x50272x4096": {
+        "cycles": 65869757,
+        "reads": 1809930,
+        "writes": 3142,
+        "bursts": 199517,
+        "blocked": 12361749,
+        "foreground_wait": 615175,
+        "background_wait": 44284469,
+        "refreshes": 33779,
+        "activates": 884682,
+        "active_ticks": 156968820,
+        "power_down_ticks": 16278714
+      },
+      "1x4096x16384": {
+        "cycles": 21402886,
+        "reads": 590346,
+        "writes": 256,
+        "bursts": 65408,
+        "blocked": 4099205,
+        "foreground_wait": 65644,
+        "background_wait": 14564485,
+        "refreshes": 10975,
+        "activates": 288202,
+        "active_ticks": 51002106,
+        "power_down_ticks": 5311188
+      },
+      "1x16384x4096": {
+        "cycles": 21471136,
+        "reads": 589962,
+        "writes": 1024,
+        "bursts": 65024,
+        "blocked": 4029295,
+        "foreground_wait": 203420,
+        "background_wait": 14433135,
+        "refreshes": 11010,
+        "activates": 288464,
+        "active_ticks": 51166130,
+        "power_down_ticks": 5306157
+      },
+      "4096x5120x5120": {
+        "cycles": 4382726941,
+        "reads": 31457290,
+        "writes": 1310720,
+        "bursts": 3112960,
+        "blocked": 0,
+        "foreground_wait": 116783880,
+        "background_wait": 776504307,
+        "refreshes": 2247552,
+        "activates": 29910795,
+        "active_ticks": 5589613931,
+        "power_down_ticks": 282106714
+      },
+      "4096x13824x5120": {
+        "cycles": 11833535345,
+        "reads": 84213770,
+        "writes": 3538944,
+        "bursts": 8404992,
+        "blocked": 0,
+        "foreground_wait": 316953436,
+        "background_wait": 2096464404,
+        "refreshes": 6068479,
+        "activates": 81667269,
+        "active_ticks": 15102216083,
+        "power_down_ticks": 755033918
+      },
+      "4096x5120x13824": {
+        "cycles": 11795847137,
+        "reads": 84934666,
+        "writes": 1310720,
+        "bursts": 8417280,
+        "blocked": 0,
+        "foreground_wait": 259166156,
+        "background_wait": 2101557372,
+        "refreshes": 6049152,
+        "activates": 81118892,
+        "active_ticks": 14927533147,
+        "power_down_ticks": 761447374
+      },
+      "1x32000x5120": {
+        "cycles": 52414040,
+        "reads": 1440170,
+        "writes": 2000,
+        "bursts": 159000,
+        "blocked": 10016653,
+        "foreground_wait": 312886,
+        "background_wait": 35456653,
+        "refreshes": 26878,
+        "activates": 701943,
+        "active_ticks": 124891655,
+        "power_down_ticks": 12956931
+      },
+      "1x5120x5120": {
+        "cycles": 8392790,
+        "reads": 230570,
+        "writes": 320,
+        "bursts": 25440,
+        "blocked": 1603843,
+        "foreground_wait": 55006,
+        "background_wait": 5674243,
+        "refreshes": 4303,
+        "activates": 112578,
+        "active_ticks": 19998020,
+        "power_down_ticks": 2074311
+      },
+      "1x13824x5120": {
+        "cycles": 22647290,
+        "reads": 622250,
+        "writes": 864,
+        "bursts": 68688,
+        "blocked": 4327991,
+        "foreground_wait": 138510,
+        "background_wait": 15318071,
+        "refreshes": 11613,
+        "activates": 303420,
+        "active_ticks": 53963578,
+        "power_down_ticks": 5598207
+      },
+      "1x5120x13824": {
+        "cycles": 22609020,
+        "reads": 622522,
+        "writes": 320,
+        "bursts": 68960,
+        "blocked": 4362956,
+        "foreground_wait": 65547,
+        "background_wait": 15396556,
+        "refreshes": 11594,
+        "activates": 304540,
+        "active_ticks": 53874087,
+        "power_down_ticks": 5600376
+      }
+    }
+  },
+  "models": {
+    "LLaMA-2-7B": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "wide",
+              4096,
+              11008,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              11008,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              4096,
+              11008,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              11008,
+              16
+            ],
+            [
+              "wide",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "wide",
+              1,
+              11008,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              11008,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              4096,
+              11008,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              11008,
+              16
+            ],
+            [
+              "wide",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "ant8",
+              4096,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "ant",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "ant8",
+              1,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "ant",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "mant8",
+              4096,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "mant",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "mant8",
+              1,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "mant",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "micro8",
+              4096,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "micro",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "micro8",
+              1,
+              11008,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              11008,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              4096,
+              11008,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              11008,
+              24
+            ],
+            [
+              "micro",
+              1,
+              32000,
+              4096,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 793183057936
+    },
+    "Llama-3-8B": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "wide",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "wide",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "ant",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "ant",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "mant",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "mant",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "micro",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "micro",
+              1,
+              128256,
+              4096,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 895886121726
+    },
+    "Falcon-7B": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              4672,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4544,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              4096,
+              18176,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4544,
+              18176,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4672,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              4096,
+              4544,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              18176,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              4096,
+              4544,
+              18176,
+              16
+            ],
+            [
+              "wide",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              4672,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4544,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              1,
+              18176,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4544,
+              18176,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4672,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              1,
+              4544,
+              4608,
+              16
+            ],
+            [
+              "olive",
+              1,
+              18176,
+              4608,
+              16
+            ],
+            [
+              "wide",
+              1,
+              4544,
+              18176,
+              16
+            ],
+            [
+              "wide",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              4096,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "ant",
+              4096,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              4096,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              4096,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "ant",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              1,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "ant",
+              1,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              1,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "ant",
+              1,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "ant8",
+              1,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "ant",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              4096,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "mant",
+              4096,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              4096,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              4096,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "mant",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              1,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "mant",
+              1,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              1,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "mant",
+              1,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "mant8",
+              1,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "mant",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              4096,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "micro",
+              4096,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              4096,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              4096,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "micro",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              4672,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4544,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              1,
+              18176,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4544,
+              18176,
+              24
+            ],
+            [
+              "micro",
+              1,
+              4672,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              1,
+              4544,
+              4608,
+              8
+            ],
+            [
+              "micro",
+              1,
+              18176,
+              4608,
+              24
+            ],
+            [
+              "micro8",
+              1,
+              4544,
+              18176,
+              8
+            ],
+            [
+              "micro",
+              1,
+              65024,
+              4608,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 977548189774
+    },
+    "Mistral-7B-v0.3": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              4096,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              4096,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "wide",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              1024,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "olive",
+              1,
+              14336,
+              4096,
+              32
+            ],
+            [
+              "wide",
+              1,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              14336,
+              16
+            ],
+            [
+              "wide",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "ant",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "ant",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "ant8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "ant",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "mant",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "mant",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "mant8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "mant",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              4096,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              4096,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "micro",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              4096,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              1024,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              1024,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              14336,
+              4096,
+              16
+            ],
+            [
+              "micro",
+              1,
+              14336,
+              4096,
+              48
+            ],
+            [
+              "micro8",
+              1,
+              4096,
+              14336,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              14336,
+              24
+            ],
+            [
+              "micro",
+              1,
+              32768,
+              4096,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 895405655170
+    },
+    "OPT-6.7B": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "wide",
+              4096,
+              16384,
+              4096,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              4096,
+              16384,
+              16
+            ],
+            [
+              "olive",
+              4096,
+              16384,
+              4096,
+              16
+            ],
+            [
+              "wide",
+              4096,
+              4096,
+              16384,
+              16
+            ],
+            [
+              "wide",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              4096,
+              64
+            ],
+            [
+              "wide",
+              1,
+              16384,
+              4096,
+              16
+            ],
+            [
+              "olive",
+              1,
+              4096,
+              16384,
+              16
+            ],
+            [
+              "olive",
+              1,
+              16384,
+              4096,
+              16
+            ],
+            [
+              "wide",
+              1,
+              4096,
+              16384,
+              16
+            ],
+            [
+              "wide",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "ant8",
+              4096,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "ant",
+              4096,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "ant",
+              4096,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "ant8",
+              4096,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "ant",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "ant8",
+              1,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "ant",
+              1,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "ant",
+              1,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "ant8",
+              1,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "ant",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "mant8",
+              4096,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "mant",
+              4096,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "mant",
+              4096,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "mant8",
+              4096,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "mant",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "mant8",
+              1,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "mant",
+              1,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "mant",
+              1,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "mant8",
+              1,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "mant",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "micro8",
+              4096,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "micro",
+              4096,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "micro",
+              4096,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "micro8",
+              4096,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "micro",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              4096,
+              4096,
+              32
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              4096,
+              96
+            ],
+            [
+              "micro8",
+              1,
+              16384,
+              4096,
+              8
+            ],
+            [
+              "micro",
+              1,
+              4096,
+              16384,
+              24
+            ],
+            [
+              "micro",
+              1,
+              16384,
+              4096,
+              24
+            ],
+            [
+              "micro8",
+              1,
+              4096,
+              16384,
+              8
+            ],
+            [
+              "micro",
+              1,
+              50272,
+              4096,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 880358337908
+    },
+    "LLaMA-2-13B": {
+      "operations": {
+        "olive": {
+          "PREFILL": [
+            [
+              "wide",
+              4096,
+              5120,
+              5120,
+              80
+            ],
+            [
+              "olive",
+              4096,
+              5120,
+              5120,
+              80
+            ],
+            [
+              "wide",
+              4096,
+              13824,
+              5120,
+              40
+            ],
+            [
+              "olive",
+              4096,
+              13824,
+              5120,
+              40
+            ],
+            [
+              "wide",
+              4096,
+              5120,
+              13824,
+              20
+            ],
+            [
+              "olive",
+              4096,
+              5120,
+              13824,
+              20
+            ],
+            [
+              "wide",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "wide",
+              1,
+              5120,
+              5120,
+              80
+            ],
+            [
+              "olive",
+              1,
+              5120,
+              5120,
+              80
+            ],
+            [
+              "wide",
+              1,
+              13824,
+              5120,
+              40
+            ],
+            [
+              "olive",
+              1,
+              13824,
+              5120,
+              40
+            ],
+            [
+              "wide",
+              1,
+              5120,
+              13824,
+              20
+            ],
+            [
+              "olive",
+              1,
+              5120,
+              13824,
+              20
+            ],
+            [
+              "wide",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ]
+        },
+        "ant": {
+          "PREFILL": [
+            [
+              "ant8",
+              4096,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "ant",
+              4096,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "ant8",
+              4096,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "ant",
+              4096,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "ant8",
+              4096,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "ant",
+              4096,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "ant",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "ant8",
+              1,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "ant",
+              1,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "ant8",
+              1,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "ant",
+              1,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "ant8",
+              1,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "ant",
+              1,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "ant",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ]
+        },
+        "mant": {
+          "PREFILL": [
+            [
+              "mant8",
+              4096,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "mant",
+              4096,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "mant8",
+              4096,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "mant",
+              4096,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "mant8",
+              4096,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "mant",
+              4096,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "mant",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "mant8",
+              1,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "mant",
+              1,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "mant8",
+              1,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "mant",
+              1,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "mant8",
+              1,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "mant",
+              1,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "mant",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ]
+        },
+        "micro": {
+          "PREFILL": [
+            [
+              "micro8",
+              4096,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "micro",
+              4096,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "micro8",
+              4096,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "micro",
+              4096,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "micro8",
+              4096,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "micro",
+              4096,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "micro",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ],
+          "DECODE": [
+            [
+              "micro8",
+              1,
+              5120,
+              5120,
+              40
+            ],
+            [
+              "micro",
+              1,
+              5120,
+              5120,
+              120
+            ],
+            [
+              "micro8",
+              1,
+              13824,
+              5120,
+              20
+            ],
+            [
+              "micro",
+              1,
+              13824,
+              5120,
+              60
+            ],
+            [
+              "micro8",
+              1,
+              5120,
+              13824,
+              10
+            ],
+            [
+              "micro",
+              1,
+              5120,
+              13824,
+              30
+            ],
+            [
+              "micro",
+              1,
+              32000,
+              5120,
+              1
+            ]
+          ]
+        }
+      },
+      "M2XFP_cycles": 1972401598294
+    }
+  }
+}

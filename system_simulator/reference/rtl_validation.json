@@ -1,0 +1,98 @@
+{
+  "33x96x4096": {
+    "before": {
+      "shape": [
+        33,
+        96,
+        4096
+      ],
+      "outputs": 3168,
+      "cycles": 446323,
+      "reads": 10432,
+      "writes": 99,
+      "wait": 262521,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    },
+    "after": {
+      "shape": [
+        33,
+        96,
+        4096
+      ],
+      "outputs": 3168,
+      "cycles": 432673,
+      "reads": 9984,
+      "writes": 99,
+      "wait": 252472,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    }
+  },
+  "33x96x5120": {
+    "before": {
+      "shape": [
+        33,
+        96,
+        5120
+      ],
+      "outputs": 3168,
+      "cycles": 625363,
+      "reads": 15264,
+      "writes": 99,
+      "wait": 382920,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    },
+    "after": {
+      "shape": [
+        33,
+        96,
+        5120
+      ],
+      "outputs": 3168,
+      "cycles": 561373,
+      "reads": 13216,
+      "writes": 99,
+      "wait": 335158,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    }
+  },
+  "33x96x4608": {
+    "before": {
+      "shape": [
+        33,
+        96,
+        4608
+      ],
+      "outputs": 3168,
+      "cycles": 466761,
+      "reads": 10480,
+      "writes": 99,
+      "wait": 271947,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    },
+    "after": {
+      "shape": [
+        33,
+        96,
+        4608
+      ],
+      "outputs": 3168,
+      "cycles": 466761,
+      "reads": 10480,
+      "writes": 99,
+      "wait": 271947,
+      "shifted_output": false,
+      "stalls": false,
+      "error": -1
+    }
+  }
+}

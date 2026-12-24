@@ -1,0 +1,342 @@
+{
+  "1x4096x4096": {
+    "before": {
+      "total_cycles": 6423456,
+      "matrix_cycles": 6423321,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 3764237,
+      "frontend_groups": 128,
+      "GB_hits": 0,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 2,
+      "scratch_high_water": 1,
+      "segments": 16384,
+      "read_requests": 147584,
+      "write_requests": 128,
+      "logical_read_bytes": 9445376,
+      "controller_cycles": {
+        "controller_0": 135,
+        "controller_1": 16384,
+        "controller_2": 16384,
+        "controller_3": 6390553
+      },
+      "aggregate_segment_metrics": [
+        6374169,
+        5735321,
+        48768,
+        557056,
+        256,
+        0
+      ],
+      "ddr_acts": 68619,
+      "ddr_active_cycles": 15310719,
+      "ddr_refreshes": 3294,
+      "ddr_active_pd_cycles": 1326059
+    },
+    "after": {
+      "total_cycles": 6423456,
+      "matrix_cycles": 6423321,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 3764237,
+      "frontend_groups": 128,
+      "GB_hits": 0,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 2,
+      "scratch_high_water": 1,
+      "segments": 16384,
+      "read_requests": 147584,
+      "write_requests": 128,
+      "logical_read_bytes": 9445376,
+      "controller_cycles": {
+        "controller_0": 135,
+        "controller_1": 16384,
+        "controller_2": 16384,
+        "controller_3": 6390553
+      },
+      "aggregate_segment_metrics": [
+        6374169,
+        5735321,
+        48768,
+        557056,
+        256,
+        0
+      ],
+      "ddr_acts": 68619,
+      "ddr_active_cycles": 15310719,
+      "ddr_refreshes": 3294,
+      "ddr_active_pd_cycles": 1326059
+    }
+  },
+  "64x512x4096": {
+    "before": {
+      "total_cycles": 2600684,
+      "matrix_cycles": 2599361,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 1580406,
+      "frontend_groups": 28352,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 4096,
+      "read_requests": 63168,
+      "write_requests": 1024,
+      "logical_read_bytes": 4042752,
+      "controller_cycles": {
+        "controller_0": 1323,
+        "controller_1": 4096,
+        "controller_2": 4096,
+        "controller_3": 2591169
+      },
+      "aggregate_segment_metrics": [
+        2587073,
+        2324525,
+        109140,
+        139264,
+        5952,
+        3904
+      ],
+      "ddr_acts": 22857,
+      "ddr_active_cycles": 6193528,
+      "ddr_refreshes": 1333,
+      "ddr_active_pd_cycles": 567591
+    },
+    "after": {
+      "total_cycles": 2395858,
+      "matrix_cycles": 2394467,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 1428690,
+      "frontend_groups": 21632,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 4096,
+      "read_requests": 56448,
+      "write_requests": 1024,
+      "logical_read_bytes": 3612672,
+      "controller_cycles": {
+        "controller_0": 1391,
+        "controller_1": 4096,
+        "controller_2": 4096,
+        "controller_3": 2386275
+      },
+      "aggregate_segment_metrics": [
+        2382179,
+        2112491,
+        116280,
+        139264,
+        5952,
+        3904
+      ],
+      "ddr_acts": 21470,
+      "ddr_active_cycles": 5707278,
+      "ddr_refreshes": 1228,
+      "ddr_active_pd_cycles": 507355
+    }
+  },
+  "64x640x5120": {
+    "before": {
+      "total_cycles": 5097292,
+      "matrix_cycles": 5096026,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 3264785,
+      "frontend_groups": 74688,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 6400,
+      "read_requests": 130240,
+      "write_requests": 1280,
+      "logical_read_bytes": 8335360,
+      "controller_cycles": {
+        "controller_0": 1266,
+        "controller_1": 6400,
+        "controller_2": 6400,
+        "controller_3": 5083226
+      },
+      "aggregate_segment_metrics": [
+        5076826,
+        4700742,
+        138244,
+        217600,
+        7440,
+        4880
+      ],
+      "ddr_acts": 49181,
+      "ddr_active_cycles": 12126832,
+      "ddr_refreshes": 2613,
+      "ddr_active_pd_cycles": 1167845
+    },
+    "after": {
+      "total_cycles": 3883805,
+      "matrix_cycles": 3882401,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 2360145,
+      "frontend_groups": 35776,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 6400,
+      "read_requests": 91328,
+      "write_requests": 1280,
+      "logical_read_bytes": 5844992,
+      "controller_cycles": {
+        "controller_0": 1404,
+        "controller_1": 6400,
+        "controller_2": 6400,
+        "controller_3": 3869601
+      },
+      "aggregate_segment_metrics": [
+        3863201,
+        3445773,
+        179588,
+        217600,
+        7440,
+        4880
+      ],
+      "ddr_acts": 40296,
+      "ddr_active_cycles": 9246249,
+      "ddr_refreshes": 1991,
+      "ddr_active_pd_cycles": 819372
+    }
+  },
+  "64x2048x11008": {
+    "before": {
+      "total_cycles": 53473550,
+      "matrix_cycles": 53472181,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 37208345,
+      "frontend_groups": 977600,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 44032,
+      "read_requests": 1371840,
+      "write_requests": 4096,
+      "logical_read_bytes": 87797760,
+      "controller_cycles": {
+        "controller_0": 1369,
+        "controller_1": 44032,
+        "controller_2": 44032,
+        "controller_3": 53384117
+      },
+      "aggregate_segment_metrics": [
+        53340085,
+        51272737,
+        458388,
+        1497088,
+        23808,
+        15616
+      ],
+      "ddr_acts": 717137,
+      "ddr_active_cycles": 127455170,
+      "ddr_refreshes": 27422,
+      "ddr_active_pd_cycles": 12312767
+    },
+    "after": {
+      "total_cycles": 52474960,
+      "matrix_cycles": 52473588,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 36433939,
+      "frontend_groups": 949376,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 64,
+      "scratch_high_water": 1,
+      "segments": 44032,
+      "read_requests": 1343616,
+      "write_requests": 4096,
+      "logical_read_bytes": 85991424,
+      "controller_cycles": {
+        "controller_0": 1372,
+        "controller_1": 44032,
+        "controller_2": 44032,
+        "controller_3": 52385524
+      },
+      "aggregate_segment_metrics": [
+        52341492,
+        50244156,
+        488376,
+        1497088,
+        23808,
+        15616
+      ],
+      "ddr_acts": 701683,
+      "ddr_active_cycles": 125075264,
+      "ddr_refreshes": 26910,
+      "ddr_active_pd_cycles": 12062789
+    }
+  },
+  "33x96x4608": {
+    "before": {
+      "total_cycles": 466760,
+      "matrix_cycles": 466340,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 271947,
+      "frontend_groups": 4752,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 48,
+      "scratch_high_water": 1,
+      "segments": 864,
+      "read_requests": 10480,
+      "write_requests": 99,
+      "logical_read_bytes": 670720,
+      "controller_cycles": {
+        "controller_0": 420,
+        "controller_1": 864,
+        "controller_2": 864,
+        "controller_3": 464612
+      },
+      "aggregate_segment_metrics": [
+        463748,
+        421430,
+        10656,
+        29376,
+        558,
+        360
+      ],
+      "ddr_acts": 4655,
+      "ddr_active_cycles": 1110873,
+      "ddr_refreshes": 239,
+      "ddr_active_pd_cycles": 94052
+    },
+    "after": {
+      "total_cycles": 466760,
+      "matrix_cycles": 466340,
+      "request_stall_cycles": 0,
+      "response_wait_cycles": 271947,
+      "frontend_groups": 4752,
+      "GB_hits": 4096,
+      "GB_fills": 4096,
+      "output_fifo_high_water": 48,
+      "scratch_high_water": 1,
+      "segments": 864,
+      "read_requests": 10480,
+      "write_requests": 99,
+      "logical_read_bytes": 670720,
+      "controller_cycles": {
+        "controller_0": 420,
+        "controller_1": 864,
+        "controller_2": 864,
+        "controller_3": 464612
+      },
+      "aggregate_segment_metrics": [
+        463748,
+        421430,
+        10656,
+        29376,
+        558,
+        360
+      ],
+      "ddr_acts": 4655,
+      "ddr_active_cycles": 1110873,
+      "ddr_refreshes": 239,
+      "ddr_active_pd_cycles": 94052
+    }
+  }
+}

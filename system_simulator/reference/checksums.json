@@ -1,0 +1,13 @@
+{
+  "src/mxrot_fig15.cpp": "68ce69fe900a23f1c2810ee513c88d147524c000680950e3b9e7e69c1b64dc78",
+  "src/rank_row_policy.hpp": "1de00676c43354d7f95f4a8c30079c3943c500acb7ab93767b11e0ece64dd515",
+  "src/serial_ddr_clock.hpp": "3691f2142afa056a3e6c31130b487c95e08677ed0ec63e67606810490c27c721",
+  "inputs/baseline_304kib.json": "2f1e4740270431acfe30252c504fd3a3ab9b7ca739363625be0ddf353954c116",
+  "inputs/baseline_cycles.json": "fb9a462080b0ad493fc38a62f1f9ba666b3a1e9152e19e9249c7eafe2bea6ffc",
+  "inputs/shape_energy.json": "15a371bd2869f2a94d10a5a1aab6d6c8f6dd654815fdf0f20d4fc825e792197b",
+  "inputs/workloads.json": "99ec93bbb59f2878c78a94686c2fe1716ceb2f38ec2e70b1ade500665271acad",
+  "reference/fig15_expected.json": "7cae9f29ad77b9c564b19f627531ec92e9e1c1ba9693540976ae895c2ee0ae94",
+  "reference/figure15_source.csv": "6c8fac66fe1b8319d9a7287c732355c6b1d52a7bbc68506aee1297b543db8372",
+  "reference/model_validation.json": "682be3e7fec55cd44b0b6c9dd73085929fc0ddc7ebb9179cf73e0444f6d0d65d",
+  "reference/rtl_validation.json": "0178080b37953ef4b2d2cb723352153bb2deed172144d02307797dae9e7dee53"
+}
