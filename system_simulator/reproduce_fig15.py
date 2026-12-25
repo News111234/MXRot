@@ -20,7 +20,7 @@ def load(path):
 def reproduce():
     workload = load(ROOT / "inputs/workloads.json")
     delta = load(ROOT / "inputs/shape_energy.json")
-    base = load(ROOT / "inputs/baseline_304kib.json")
+    base = load(ROOT / "inputs/baseline_energy.json")
     baseline_cycles = load(ROOT / "inputs/baseline_cycles.json")
     assert workload["mode"] == delta["mode"] == "cap224mid1024"
     assert base["capacity_KiB"] == 304

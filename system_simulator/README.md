@@ -27,7 +27,7 @@ python system_simulator/replay.py 33 96 4096
 | --- | --- |
 | [src/](src/) | C++ cycle model and DDR timing policy |
 | [inputs/](inputs/) | Archived workloads, cycle counters, system configuration and calibrated energy records |
-| [System configuration and energy ledger](inputs/baseline_304kib.json) | Input parameters and baseline energy records |
+| [System configuration and energy ledger](inputs/baseline_energy.json) | Input parameters and baseline energy records |
 | [reference/](reference/) | Reference outputs and RTL/model regression records |
 | [replay.py](replay.py) | Cycle replay and regression checks |
 | [reproduce_fig15.py](reproduce_fig15.py) | Aggregate archived timing and energy data |

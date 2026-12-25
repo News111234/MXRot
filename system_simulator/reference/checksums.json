@@ -2,7 +2,7 @@
   "src/mxrot_fig15.cpp": "68ce69fe900a23f1c2810ee513c88d147524c000680950e3b9e7e69c1b64dc78",
   "src/rank_row_policy.hpp": "1de00676c43354d7f95f4a8c30079c3943c500acb7ab93767b11e0ece64dd515",
   "src/serial_ddr_clock.hpp": "3691f2142afa056a3e6c31130b487c95e08677ed0ec63e67606810490c27c721",
-  "inputs/baseline_304kib.json": "2f1e4740270431acfe30252c504fd3a3ab9b7ca739363625be0ddf353954c116",
+  "inputs/baseline_energy.json": "2f1e4740270431acfe30252c504fd3a3ab9b7ca739363625be0ddf353954c116",
   "inputs/baseline_cycles.json": "fb9a462080b0ad493fc38a62f1f9ba666b3a1e9152e19e9249c7eafe2bea6ffc",
   "inputs/shape_energy.json": "15a371bd2869f2a94d10a5a1aab6d6c8f6dd654815fdf0f20d4fc825e792197b",
   "inputs/workloads.json": "99ec93bbb59f2878c78a94686c2fe1716ceb2f38ec2e70b1ade500665271acad",
