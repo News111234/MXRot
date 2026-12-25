@@ -44,8 +44,8 @@ system_simulator/
 ├── inputs/
 │   ├── workloads.json          # Six-model prefill/decode GEMM plans and cycle records
 │   ├── baseline_cycles.json    # Baseline operation counts and per-shape cycle counters
-│   ├── baseline_304kib.json    # Calibrated pre-update system energy ledger
-│   └── shape_energy.json       # Per-shape energy records before/after residency update
+│   ├── baseline_304kib.json    # Calibrated system energy ledger
+│   └── shape_energy.json       # Per-shape calibrated energy records
 ├── reference/                 # RTL/model regression and paper figure reference results
 ├── replay.py                  # Compile, run and verify the cycle model
 └── reproduce_fig15.py         # Recompute normalized Figure 15 numerics
@@ -53,7 +53,7 @@ system_simulator/
 
 ## Evaluation configuration
 
-- 500 MHz accelerator clock, common 64-bit DDR interface, 304 KiB system SRAM configuration.
+- 500 MHz accelerator clock, common 64-bit DDR interface; SRAM configuration and energy coefficients are recorded in the [calibrated input ledger](inputs/baseline_304kib.json).
 - Six LLMs: LLaMA-2-7B, LLaMA-3-8B, Falcon-7B, Mistral-7B-v0.3, OPT-6.7B and LLaMA-2-13B.
 - 4,096-token prefill and one decode step, with the linear-layer workload and language-model head counted according to the archived plans.
 - Cycle counts include accelerator scheduling, data residency and memory request/response behavior.
