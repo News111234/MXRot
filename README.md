@@ -10,7 +10,7 @@ The main components are:
 - **Rotation-driven dual-format adaptation:** fixed 32-element subblocks select between E1M2 and E2M1. Multiple subblocks can share one exponent, with supported group sizes `G = 32, 64, 128, 256, 512, 1024`. The activation reference uses relative-exponent counts for format selection.
 - **AMORQ (Adaptive Micro-format Orthogonal-Rotation Quantization):** the offline weight reference combines shared-exponent and micro-format selection with second-order quantization error compensation in the rotated basis.
 
-This repository provides portable PyTorch reference quantizers, a GEMM performance estimator, and the system-level cycle replay and calibrated evaluation inputs for the paper's Figure 15.
+This repository provides portable PyTorch reference quantizers, a GEMM performance estimator, and system-level evaluation scripts and calibrated inputs.
 
 ## Repository Structure
 
@@ -24,7 +24,7 @@ MXRot/
 ├── simulator/
 │   ├── gemm_sim_v1.py           # First-order GEMM performance estimator
 │   └── mxrot_hw_template.json   # Illustrative hardware configuration
-├── system_simulator/            # Paper system-level cycle replay and Figure 15 reproduction
+├── system_simulator/            # System-level evaluation scripts
 ├── LICENSE
 └── README.md
 ```
@@ -33,7 +33,7 @@ MXRot/
 | --- | --- |
 | [`quantization/`](quantization) | Rotation, FP4 pseudo-quantization, offline weight optimization and numerical error evaluation |
 | [`simulator/`](simulator) | Component cycle and memory-traffic estimation for GEMM workloads |
-| [`system_simulator/`](system_simulator) | Cycle replay, six-model workload and calibrated energy inputs, Figure 15 reproduction |
+| [`system_simulator/`](system_simulator) | Cycle replay, six-model workloads and calibrated energy inputs |
 
 ## Environment
 
@@ -44,7 +44,7 @@ Python        3.12.7
 PyTorch       2.13.0 (CPU build)
 ```
 
-The GEMM estimator and system-level numerical reproduction require no third-party Python packages; the cycle replay requires G++ with C++11 support. The synthetic quantization demos do not require a GPU. The reference quantizers can also be used with CUDA-enabled PyTorch installations.
+The GEMM estimator and system-level aggregation scripts require no third-party Python packages; the cycle replay requires G++ with C++11 support. The synthetic quantization demos do not require a GPU. The reference quantizers can also be used with CUDA-enabled PyTorch installations.
 
 ### Full-model evaluation environment
 
@@ -120,24 +120,14 @@ python simulator/gemm_sim_v1.py --config simulator/mxrot_hw_template.json --g 25
 
 The CSV includes cycle estimates for matrix multiplication, rotation, format conversion and minimum DRAM traffic, as well as estimates under different overlap assumptions.
 
-The hardware JSON template is intended for exploratory GEMM estimates. For the paper's calibrated cycle and energy results, use the system-level reproduction workflow below.
+The hardware JSON template is intended for exploratory GEMM estimates. For system-level evaluation scripts, see the directory below.
 
-## System-Level Performance Reproduction (Figure 15)
+## System-Level Evaluation Scripts
 
-The paper's system-level performance evaluation uses the frozen MXRot C++ cycle replay, six-model workload plans, RTL regression records, and calibrated energy inputs in [`system_simulator/`](system_simulator/). Reproduce the source data and verify the hardware timing model:
+The [system_simulator/](system_simulator/) directory contains C++ cycle replay, workload plans, calibrated energy inputs and Python data-aggregation scripts. See its [README](system_simulator/README.md) for the entry points and input records.
 
-```bash
-python system_simulator/reproduce_fig15.py
-python system_simulator/replay.py --verify --verify-model
-```
 
-The first command generates `figure15_source.csv` and `figure15_reproduced.json` under `system_simulator/outputs/`. The second compiles the C++ model and verifies the archived RTL cycles and DMA read/write counts. To render the figure, install Matplotlib and add `--plot` to the first command.
-
-The evaluation covers 4,096-token prefill and one decode step on six LLMs, with performance and component energy normalized to MX-OliVe. The reproduced six-model averages are **3.21× speedup and 2.66× energy efficiency** for MXRot relative to MX-OliVe.
-
-See the [system simulator README](system_simulator/README.md) for the configuration, input records and individual GEMM replay commands.
-
-## Reproduction Guide
+## Script Index
 
 | Experiment or component | Entry point |
 | --- | --- |
@@ -147,10 +137,10 @@ See the [system simulator README](system_simulator/README.md) for the configurat
 | Tensor and linear-output MSE | [`quantization/demo.py`](quantization/demo.py) |
 | GEMM cycle and traffic estimates | [`simulator/gemm_sim_v1.py`](simulator/gemm_sim_v1.py) |
 | Hardware configuration | [`simulator/mxrot_hw_template.json`](simulator/mxrot_hw_template.json) |
-| Figure 15 numerical reproduction | [`system_simulator/reproduce_fig15.py`](system_simulator/reproduce_fig15.py) |
+| System-level data aggregation | [`system_simulator/reproduce_fig15.py`](system_simulator/reproduce_fig15.py) |
 | RTL-aligned cycle replay | [`system_simulator/replay.py`](system_simulator/replay.py) |
 
-The released demos use synthetic inputs; the system-level reproduction uses the included archived cycle counters, workload plans, and calibrated energy records.
+The quantization demos use synthetic inputs. System-level scripts use the included archived cycle counters, workload plans, and calibrated energy records.
 
 ## Citation
 
